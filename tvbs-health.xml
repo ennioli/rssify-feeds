@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 01 Dec 2026 12:42:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:44:41 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>早餐常喝豆漿、米漿、燕麥奶？最新調查：市售植物奶 逾半數額外加糖</title>
+<link>https://health.tvbs.com.tw/nutrition/367858</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/nutrition/367858</guid>
+<pubDate>Wed, 02 Dec 2026 05:05:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>nutrition</category>
+<category>nutrition</category>
+<category>豆漿</category>
+<category>米漿</category>
+<category>燕麥奶</category>
+<category>植物奶</category>
+<category>添加糖</category>
+<category>乳糖不耐</category>
+<category>許惠玉</category>
+<description>早餐常喝豆漿、米漿或燕麥奶嗎？董氏基金會最新調查發現，市售122件植物奶，其中68件額外加糖，9件米漿更是全數加糖。 市售植物奶 逾半數添加糖董氏基金會2026</description>
+</item>
 <item>
 <title>流感脫離流行期仍奪24命！40多歲男住院染A流不治，入冬腸病毒仍猖狂</title>
 <link>https://health.tvbs.com.tw/medical/367862</link>
@@ -1738,24 +1755,6 @@
 <category>傷肝習慣</category>
 <category>許書華</category>
 <description>睡前嘴饞吃宵夜傷的恐怕不只是腰圍！2026年追蹤近20萬人的大型研究指出，就算體重與總熱量都相同，半夜進食仍會獨立提高脂肪肝與肝硬化風險，但常被誤解的不吃早餐反</description>
-</item>
-<item>
-<title>過動症不一定都是坐不住！2種患者超容易分心、忘東忘西 不是太粗心</title>
-<link>https://health.tvbs.com.tw/medical/367740</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/367740</guid>
-<pubDate>Thu, 26 Nov 2026 14:47:00 +0800</pubDate>
-<dc:creator>戎華儀</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>注意力不足過動症</category>
-<category>ADHD</category>
-<category>分心型注意力不足過動症</category>
-<category>過動衝動型注意力不足過動症</category>
-<category>番茄鐘工作法</category>
-<category>容易分心</category>
-<category>忘東忘西</category>
-<category>蔣立德</category>
-<description>說到注意力不足過動症（ADHD），很容易聯想到的就是個坐不住的小孩，精神科醫師指出，其實還有一種「分心型注意力不足過動症」，患者沒有過動症狀，注意力相當容易分散</description>
 </item>
 </channel>
 </rss>
