@@ -5,8 +5,43 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 04 Dec 2026 11:05:47 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:11:10 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>健身龍頭喬山開火鍋店！靠200美元啞鈴訂單起家，如今餐飲營收喊200億</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023716</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023716</guid>
+<pubDate>Fri, 04 Dec 2026 22:05:37 +0800</pubDate>
+<dc:creator>林育萱</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>喬山</category>
+<category>健身器材</category>
+<category>rssify:score=4</category>
+<description>喬山12月1日在台中開出首家加盟火鍋店桃金鍋物，目標10年內餐飲營收挑戰200億元。從健身器材到火鍋店，喬山如何複製過去的品牌經營模式？
+
+[rssify 4/5] 分析喬山跨足火鍋餐飲的品牌經營模式與營收目標，屬公司經營分析。</description>
+</item>
+<item>
+<title>不只個資外洩！AI正逼近加密防線，2大資安威脅浮現</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023714</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023714</guid>
+<pubDate>Fri, 04 Dec 2026 19:42:54 +0800</pubDate>
+<dc:creator>何佩珊</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>量子</category>
+<category>演算法</category>
+<category>AI</category>
+<category>加密</category>
+<category>駭客</category>
+<category>rssify:score=3</category>
+<description>守護網路數十年的加密演算法還沒被破解，美國國安局卻罕見示警，多家科技巨頭也聯名力挺：盡快換鎖。原因不是量子電腦，而是AI進化得太快。全球網站排除Cloudflare代管後，支援新加密的只剩22％，這場
+
+[rssify 3/5] 談 AI 進步威脅加密防線、科技巨頭籲企業盡快更換加密，屬與 AI 相關的產業風險分析。</description>
+</item>
 <item>
 <title>黃仁勳參議院聽證3小時完整拆解！漏洞在「客戶的客戶的客戶」，8大攻防一次看</title>
 <link>https://www.businessweekly.com.tw/focus/blog/3023709</link>
