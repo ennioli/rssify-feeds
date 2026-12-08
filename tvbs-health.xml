@@ -5,8 +5,24 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 08 Dec 2026 17:38:37 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 19:39:01 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>這家醫院幫員工減重 他甩18公斤工作有效率還穩血壓！45人平均瘦腰3公分</title>
+<link>https://health.tvbs.com.tw/regimen/368007</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368007</guid>
+<pubDate>Wed, 09 Dec 2026 02:01:00 +0800</pubDate>
+<dc:creator>丁彥伶</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>職場健康</category>
+<category>血壓控制</category>
+<category>腰圍管理</category>
+<category>健康管理</category>
+<category>土城醫院</category>
+<category>團隊支持</category>
+<description>新北市立土城醫院於8月推動「動起來！3人城群結隊享瘦去」活動，透過3人組隊、相互鼓勵並搭配運動與健康餐紀錄，協助員工將健康管理融入日常，打造友善健康職場。 活動</description>
+</item>
 <item>
 <title>吃補鐵軟糖能治經痛？有效靠這2招！補鐵隨餐喝「2飲料」最雷</title>
 <link>https://health.tvbs.com.tw/regimen/368002</link>
@@ -1737,24 +1753,6 @@
 <category>腎臟病</category>
 <category>蕭偉成</category>
 <description>番茄生吃能攝取維生素C，加點橄欖油煮熟則能讓脂溶性的茄紅素更好吸收。阮綜合醫院消化內科主治醫師蕭偉成指出，兩者各有優點，日常輪流搭配最理想，重點在於吃進多樣、均</description>
-</item>
-<item>
-<title>豆漿抗癌喝錯竟會食物中毒！醫曝恐怖真相 超多人不知道</title>
-<link>https://health.tvbs.com.tw/regimen/367895</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/367895</guid>
-<pubDate>Thu, 03 Dec 2026 11:14:00 +0800</pubDate>
-<dc:creator>羅以容</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>豆漿</category>
-<category>大腸激躁症</category>
-<category>消化問題</category>
-<category>腹瀉</category>
-<category>豆漿脹氣</category>
-<category>豆漿好處</category>
-<category>豆漿禁忌</category>
-<category>詹宜學</category>
-<description>早餐喝豆漿卻肚子痛、拉肚子？肝膽腸胃科醫師詹宜學指出，豆漿雖然富含植物性蛋白質與膳食纖維，但確實可能因為4種原因導致腸胃不適，了解這些原因才能找出適合自己的飲食</description>
 </item>
 </channel>
 </rss>
