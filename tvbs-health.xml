@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 08 Dec 2026 07:35:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 09:36:35 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>鈣片、D3天天吞骨質仍流失？醫揭少做1動作根本沒用 小心還傷腎</title>
+<link>https://health.tvbs.com.tw/regimen/367997</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/367997</guid>
+<pubDate>Tue, 08 Dec 2026 16:06:00 +0800</pubDate>
+<dc:creator>羅以容</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>骨質疏鬆</category>
+<category>補鈣</category>
+<category>維生素D</category>
+<category>腎臟健康</category>
+<category>負重運動</category>
+<category>沃爾夫定律</category>
+<category>洪永祥</category>
+<description>骨質疏鬆患者明明每天服用高單位鈣片、維生素D3和K2，骨密度報告卻依然不見改善，問題究竟出在哪裡？腎臟科醫師洪永祥指出，關鍵在於缺少了一個重要動作，導致骨頭「拒</description>
+</item>
 <item>
 <title>喝紫菜湯能補維生素B12？營養師揭真相：超多人都吃錯</title>
 <link>https://health.tvbs.com.tw/nutrition/367994</link>
@@ -1733,24 +1750,6 @@
 <category>小孟</category>
 <category>星座小人</category>
 <description>12/3星座運勢出爐！處女座有望發現許多商機，工作表現也能排除外界干擾；天秤座適合規劃婚後生活，但財運方面不宜貿然投資；摩羯座工作表現突出，水瓶座則有財務收益增</description>
-</item>
-<item>
-<title>哪種咖啡抗氧化效果最強？營養師破迷思：關鍵在油脂 喝前2方法減少膽固醇累積</title>
-<link>https://health.tvbs.com.tw/nutrition/367892</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/nutrition/367892</guid>
-<pubDate>Wed, 02 Dec 2026 19:42:00 +0800</pubDate>
-<dc:creator>戎華儀</dc:creator>
-<category>nutrition</category>
-<category>nutrition</category>
-<category>綠原酸</category>
-<category>手沖咖啡</category>
-<category>濾掛咖啡</category>
-<category>即溶咖啡</category>
-<category>膽固醇</category>
-<category>咖啡抗氧化</category>
-<category>陳詩昀</category>
-<category>黃軒</category>
-<description>咖啡豆所含的綠原酸，被視為咖啡有抗氧化功效的關鍵，但是咖啡烘焙深度、沖泡方式不同，能保留下來的綠原酸也不一樣多，而且還含有油脂，營養師指出，抗氧化不等於抗老化，</description>
 </item>
 </channel>
 </rss>
