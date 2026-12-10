@@ -5,8 +5,55 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:42:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:49:25 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>張忠謀談台積電海外布局！美國廠成本高一倍，營運核心仍在台灣</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023746</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023746</guid>
+<pubDate>Thu, 10 Dec 2026 10:06:39 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>rssify:score=4</category>
+<description>台積電創辦人張忠謀接受《哈佛商業評論》專訪，坦言美國廠產品單位成本較台灣高約一倍，但營運核心仍在台灣。他也談及全球化、矽盾、AI泡沫及企業領導者應具備的特質。
+
+[rssify 4/5] 張忠謀談台積電海外布局與美國廠成本，屬公司經營與產業分析。</description>
+</item>
+<item>
+<title>聯準會無視川普升息1碼、明年恐持續緊縮？美房市創16年新低</title>
+<link>https://www.businessweekly.com.tw/international/blog/3023745</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023745</guid>
+<pubDate>Thu, 10 Dec 2026 10:02:56 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>international</category>
+<category>國際</category>
+<category>全球話題</category>
+<category>升息</category>
+<category>川普</category>
+<category>聯準會</category>
+<category>rssify:score=3</category>
+<description>美國聯準會9日將利率調高1碼（0.25個百分點），暗示明年可能進一步升息。政策制定者無視總統川普要求降息呼聲，持續推動抑制通膨的政策。川普親自挑選的聯準會主席華許更直言，目前通膨「仍然過高」。
+
+[rssify 3/5] 聯準會升息與美國房市屬國際經濟動向，但摘要未直接談對台灣的影響。</description>
+</item>
+<item>
+<title>輝達季報踩線交卷！黃仁勳年薪降到1美元，3顆未爆彈還沒拆</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023743</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023743</guid>
+<pubDate>Thu, 10 Dec 2026 07:28:09 +0800</pubDate>
+<dc:creator>商周編輯處</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>黃仁勳</category>
+<category>輝達</category>
+<category>rssify:score=4</category>
+<description>輝達補交遲到的季報，承認內控重大缺失，一批台灣出貨可能違反美國出口管制，罰款恐怕重大。PwC去留與董事會調查成為下一個關鍵。
+
+[rssify 4/5] 分析輝達內控缺失與台灣出貨可能違反出口管制，屬公司經營分析且與台灣相關。</description>
+</item>
 <item>
 <title>輝達傳部分董事盼再延財報、庫藏股計畫恐受限？</title>
 <link>https://www.businessweekly.com.tw/business/blog/3023738</link>
@@ -229,6 +276,25 @@
 <description>輝達執行長黃仁勳在美國參議院銀行委員會作證3小時，首度承認裝有輝達晶片的電腦遭走私，並稱漏洞在「客戶的客戶的客戶」。從Megaspeed、新加坡營收、白宮來電到出口管制新規，8大重點完整拆解，以及台灣
 
 [rssify 4/5] 拆解黃仁勳聽證、晶片走私漏洞與出口管制新規，屬重要公司與產業分析，摘要並提及台灣相關面向。</description>
+</item>
+<item>
+<title>黃仁勳聽證會6大重點》遭美兩黨圍攻、晶片走私中國，川普力挺內幕曝光</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023708</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023708</guid>
+<pubDate>Fri, 04 Dec 2026 10:56:14 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>輝達</category>
+<category>川普</category>
+<category>黃仁勳</category>
+<category>聽證會</category>
+<category>晶片</category>
+<category>rssify:score=4</category>
+<description>美國兩黨參議員3日嚴厲質詢輝達（Nvidia）執行長黃仁勳，要求他說明輝達人工智慧（AI）晶片是否遭走私到中國，並指控他危及美國國家安全。面對議員連番提問，黃仁勳坦言，他相信搭載輝達晶片的電腦遭走私至
+
+[rssify 4/5] 輝達晶片走私爭議與美國國會聽證，屬重要公司與產業動態，且牽動 AI 供應鏈。</description>
 </item>
 <item>
 <title>超商缺工逼出新店型！全家如何讓近3成顧客自己結帳？</title>
