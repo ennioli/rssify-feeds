@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 09 Dec 2026 23:46:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:47:17 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>遺產繼承最怕生前漏交代！留下一份「資產負債地圖」 別讓子女找不到錢</title>
+<link>https://health.tvbs.com.tw/life/368040</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/life/368040</guid>
+<pubDate>Thu, 10 Dec 2026 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>life</category>
+<category>life</category>
+<category>遺產</category>
+<category>資產</category>
+<category>債務</category>
+<category>股票</category>
+<category>資產負債地圖</category>
+<category>生前規劃</category>
+<category>吳佳駿</category>
+<description>生前沒交代清楚的資產與負債，可能讓家人在辦理遺產繼承時遇上麻煩，不但多花時間奔波，還可能傷了手足感情，其實提前留下一份「資產負債地圖」，就能讓家人少走許多冤枉路</description>
+</item>
 <item>
 <title>減肥一定要打瘦瘦針？有天然瘦瘦針？營養師推4類食物增飽足感+進食順序</title>
 <link>https://health.tvbs.com.tw/regimen/368039</link>
@@ -1729,24 +1746,6 @@
 <category>走上坡</category>
 <category>王竣平</category>
 <description>有人坐著腰痠、走路反而舒緩，也有人走10分鐘就腿麻，或一走遠骨盆就痛？潤生復健科診所院長王竣平指出，同樣是走路疼痛，背後可能藏著3種截然不同的脊椎或關節問題，走</description>
-</item>
-<item>
-<title>股災來襲ETF怎麼選？「這檔」1年賺300%  賴憲政曝3種抗震組合</title>
-<link>https://health.tvbs.com.tw/review/367931</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/review/367931</guid>
-<pubDate>Fri, 04 Dec 2026 11:50:00 +0800</pubDate>
-<dc:creator>高麗玲</dc:creator>
-<category>review</category>
-<category>review</category>
-<category>ETF投資</category>
-<category>被動式ETF</category>
-<category>主動式ETF</category>
-<category>股災</category>
-<category>投資組合</category>
-<category>股市波動</category>
-<category>資產配置</category>
-<category>賴憲政</category>
-<description>股市一震盪就吃不下、睡不著，該挑主動式還是被動式ETF才不會受傷？資深股市分析師賴憲政解析，主、被動式差異與3種抗震配置，其中復華中國5G（00877）近1年達</description>
 </item>
 </channel>
 </rss>
