@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 10 Dec 2026 19:52:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:53:32 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>醫院自己發電！長庚5年投6.48億小水力發電 近5次均獲節能金獎</title>
+<link>https://health.tvbs.com.tw/life/368065</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/life/368065</guid>
+<pubDate>Fri, 11 Dec 2026 04:45:00 +0800</pubDate>
+<dc:creator>丁彥伶</dc:creator>
+<category>life</category>
+<category>life</category>
+<category>節能減碳</category>
+<category>再生能源</category>
+<category>醫療機構</category>
+<category>永續發展</category>
+<category>ESG</category>
+<category>綠色醫療</category>
+<category>能源管理</category>
+<category>淨零排放</category>
+<description>長庚醫療體系深耕節能創新再度傳來捷報！今年由桃園長庚紀念醫院代表參加「115年經濟部節能標竿獎」評選並榮獲E組金獎，連同本次獲獎，長庚近5次參賽均獲得金獎肯定。</description>
+</item>
 <item>
 <title>國泰醫院首戰獲2026國家永續發展獎！減碳近22％揭4行動</title>
 <link>https://health.tvbs.com.tw/life/368064</link>
@@ -1728,24 +1746,6 @@
 <category>傷腦</category>
 <category>致癌</category>
 <description>日常生活中常見的日用品看似方便實用，背後卻可能暗藏「殺機」。早前有報導指出，一名孕婦不幸流產，醫生推斷與房間裡的樟腦丸（二氯苯）有關。事實上，這類生活毒素防不勝</description>
-</item>
-<item>
-<title>拿衛生棉加壓竟是止血神招！急診醫教外傷救命關鍵 急難包必備1小物</title>
-<link>https://health.tvbs.com.tw/review/367811</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/review/367811</guid>
-<pubDate>Mon, 07 Dec 2026 11:00:00 +0800</pubDate>
-<dc:creator>許佳惠</dc:creator>
-<category>review</category>
-<category>review</category>
-<category>急救知識</category>
-<category>止血方法</category>
-<category>外傷處置</category>
-<category>災難應變</category>
-<category>緊急醫療</category>
-<category>穿刺傷</category>
-<category>陳春廷</category>
-<category>名醫觀點</category>
-<description>台灣地處環太平洋地震帶，地震頻繁，加上兩岸局勢緊張，民眾對於緊急災難的應變能力顯得格外重要。當建築物倒塌、爆炸或武力攻擊等高風險情境發生時，現場往往傷患眾多，救</description>
 </item>
 </channel>
 </rss>
