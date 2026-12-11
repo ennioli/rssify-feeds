@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 10 Dec 2026 23:54:07 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:54:45 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>降血壓做什麼運動？醫推5種有氧運動 助血管放鬆、改善血脂</title>
+<link>https://health.tvbs.com.tw/regimen/368060</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368060</guid>
+<pubDate>Fri, 11 Dec 2026 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>高血壓</category>
+<category>運動</category>
+<category>有氧運動</category>
+<category>降血壓</category>
+<category>降血脂</category>
+<category>心臟病</category>
+<category>林永青</category>
+<description>血壓偏高，該多休息還是多運動？許多人怕心臟負擔加重，連快走都不敢，但適度運動有助控制血壓，也能促進血液循環。高血壓患者適合做哪些運動？每次要動多久才有效？ 血壓</description>
+</item>
 <item>
 <title>醫院自己發電！長庚5年投6.48億小水力發電 近5次均獲節能金獎</title>
 <link>https://health.tvbs.com.tw/life/368065</link>
@@ -1728,24 +1745,6 @@
 <category>黃景義</category>
 <category>健身營養</category>
 <description>台北市衛生局12/7公布10月份抽驗網路購物平台販售的各式蛋白粉和冷凍雞胸肉，抽驗41件抓到4件不合格，都已被要求下架，其中3件都是包裝上產地和有效日期標示不合</description>
-</item>
-<item>
-<title>荷爾蒙能當長壽藥？國際研究揭更年期「生理懸崖」這歲數前用才有利</title>
-<link>https://health.tvbs.com.tw/medical/367957</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/367957</guid>
-<pubDate>Mon, 07 Dec 2026 11:29:00 +0800</pubDate>
-<dc:creator>高麗玲</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>更年期</category>
-<category>停經</category>
-<category>荷爾蒙治療</category>
-<category>女性健康</category>
-<category>生理懸崖</category>
-<category>衰老</category>
-<category>骨質健康</category>
-<category>歐瀚文</category>
-<description>現代女性有超過1/3人生在停經後度過，最新國際研究更發現最後1次月經前後恐面臨「生理懸崖」，不少人想靠荷爾蒙求長壽。瀚仕診所醫師歐瀚文提醒，荷爾蒙並非長壽藥，未</description>
 </item>
 </channel>
 </rss>
