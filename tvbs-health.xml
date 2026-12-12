@@ -5,8 +5,24 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 11 Dec 2026 20:01:09 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:02:06 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>打呼超大聲？有沒有睡眠呼吸中止症看臉就知道！小心失智、高血糖</title>
+<link>https://health.tvbs.com.tw/review/368088</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/review/368088</guid>
+<pubDate>Sat, 12 Dec 2026 07:10:00 +0800</pubDate>
+<dc:creator>羅以容</dc:creator>
+<category>review</category>
+<category>review</category>
+<category>打呼</category>
+<category>睡眠呼吸中止症</category>
+<category>高血壓</category>
+<category>失智症</category>
+<category>睡眠呼吸障礙</category>
+<category>江秉穎</category>
+<description>半夜鼾聲如雷，甚至吵到連隔壁房間都聽得見，很多人只覺得影響睡眠、傷了夫妻感情。但其實與健康息息相關，健康主播鄭凱云在《如果云知道》邀請睡眠專家江秉穎醫師分享睡眠</description>
+</item>
 <item>
 <title>小腿紅腫痛亂擦藥險截肢！是蜂窩組織炎嗎？醫揭4種病超類似易搞錯</title>
 <link>https://health.tvbs.com.tw/medical/368092</link>
@@ -1729,24 +1745,6 @@
 <category>保肌減脂</category>
 <category>蕭捷健</category>
 <description>減重後體重變輕，站上體脂計卻發現體脂率幾乎沒動？減重醫師蕭捷健指出，這代表掉的可能多是寶貴肌肉！最新33篇實驗證實，光靠多吃蛋白質遠遠不夠，尤其打瘦瘦針更要留意</description>
-</item>
-<item>
-<title>手上100萬該買整張還是零股？超跑芭樂：分批布局買零股分散成本</title>
-<link>https://health.tvbs.com.tw/review/367980</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/review/367980</guid>
-<pubDate>Tue, 08 Dec 2026 12:28:00 +0800</pubDate>
-<dc:creator>李南燕</dc:creator>
-<category>review</category>
-<category>review</category>
-<category>零股交易</category>
-<category>手續費</category>
-<category>小額投資</category>
-<category>分批買進</category>
-<category>投資策略</category>
-<category>超跑芭樂</category>
-<category>王仲麟</category>
-<category>試搓</category>
-<description>想用小額資金投資台股，零股交易一直是不少投資人的選擇。不過，零股交易時間過去比整股晚10分鐘，容易讓投資人錯過開盤時的交易機會。理財專家「超馬芭樂」王仲麟指出，</description>
 </item>
 </channel>
 </rss>
