@@ -5,8 +5,24 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 12 Dec 2026 04:02:58 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:05:55 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>12/13星座運勢 金牛射手財運大豐收！雙魚收益看漲 1星座小心資金周轉</title>
+<link>https://health.tvbs.com.tw/life/368076</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/life/368076</guid>
+<pubDate>Sun, 13 Dec 2026 00:02:00 +0800</pubDate>
+<dc:creator>朱育嫻</dc:creator>
+<category>life</category>
+<category>life</category>
+<category>12星座運勢</category>
+<category>每日星座運勢</category>
+<category>財運</category>
+<category>幸運色</category>
+<category>星座貴人</category>
+<category>小孟</category>
+<description>12/13星座運勢出爐！命理專家小孟老師指出，今日職場上有不少好消息，有人獲得主管肯定、工作表現突出，也有人靠著良好人際關係獲得助力。財運更是亮點十足，不少星座</description>
+</item>
 <item>
 <title>體重沒降不是做白工！耶魯研究揭照樣降發炎 醫教2招不挨餓抗老</title>
 <link>https://health.tvbs.com.tw/medical/368089</link>
@@ -1726,24 +1742,6 @@
 <category>medical</category>
 <category>medical</category>
 <description>政府試管嬰兒補助3.0再加碼，截至今年11月底已有逾8.7萬對夫妻申請，其中拚第2胎以上比率明顯攀升。國健署署長沈靜芬提醒，年齡影響男女生育力，夫妻若未避孕達一</description>
-</item>
-<item>
-<title>反覆腹脹痛 跑遍各科都找不到病因？醫揭恐與長期壓力、失眠有關</title>
-<link>https://health.tvbs.com.tw/medical/367990</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/367990</guid>
-<pubDate>Tue, 08 Dec 2026 14:32:00 +0800</pubDate>
-<dc:creator>李南燕</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>腸躁症</category>
-<category>功能性身體症狀</category>
-<category>自律神經失調</category>
-<category>張維紘</category>
-<category>廖揮原</category>
-<category>鄧堯州</category>
-<category>李建廷</category>
-<category>黃文謙</category>
-<description>經常腹痛、腹脹，甚至全身痠痛、疲倦、睡不好，跑了好幾個科別檢查，抽血、影像檢查卻都找不到明確異常，究竟問題出在哪裡？醫師提醒，身體不舒服不一定都能在器官結構上找</description>
 </item>
 </channel>
 </rss>
