@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:02:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:02:33 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>體重沒降不是做白工！耶魯研究揭照樣降發炎 醫教2招不挨餓抗老</title>
+<link>https://health.tvbs.com.tw/medical/368089</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368089</guid>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0800</pubDate>
+<dc:creator>高麗玲</dc:creator>
+<category>medical</category>
+<category>medical</category>
+<category>體重</category>
+<category>慢性發炎</category>
+<category>抗老化</category>
+<category>體重管理</category>
+<category>免疫系統</category>
+<category>代謝健康</category>
+<category>唐雲華</category>
+<description>不少民眾控制食量卻發現體重沒降，擔心白忙一場。西園醫院家醫科主治醫師唐雲華引述《Nature Aging》研究指出，每天少吃約14%熱量持續2年，仍有助降慢性發</description>
+</item>
 <item>
 <title>打呼超大聲？有沒有睡眠呼吸中止症看臉就知道！小心失智、高血糖</title>
 <link>https://health.tvbs.com.tw/review/368088</link>
@@ -1728,23 +1745,6 @@
 <category>吳鴻來</category>
 <category>黃導演</category>
 <description>全台逾6成新發洗腎為65歲以上長者，卻僅5%選用居家腹膜透析。馬偕紀念醫院腎臟內科主任林承叡今（12/8）發表16年研究證實，高齡在家「洗肚子」不增感染風險，5</description>
-</item>
-<item>
-<title>減肥狂吃蛋白質卻白費？醫揭「少做1步」全掉肌肉、體脂根本沒降</title>
-<link>https://health.tvbs.com.tw/regimen/367987</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/367987</guid>
-<pubDate>Tue, 08 Dec 2026 13:00:00 +0800</pubDate>
-<dc:creator>朱育嫻</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>有效減體脂肪</category>
-<category>練下半身</category>
-<category>體脂率沒降</category>
-<category>深蹲</category>
-<category>弓箭步</category>
-<category>保肌減脂</category>
-<category>蕭捷健</category>
-<description>減重後體重變輕，站上體脂計卻發現體脂率幾乎沒動？減重醫師蕭捷健指出，這代表掉的可能多是寶貴肌肉！最新33篇實驗證實，光靠多吃蛋白質遠遠不夠，尤其打瘦瘦針更要留意</description>
 </item>
 </channel>
 </rss>
