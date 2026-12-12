@@ -5,7 +5,7 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:02:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:02:58 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>體重沒降不是做白工！耶魯研究揭照樣降發炎 醫教2招不挨餓抗老</title>
@@ -23,6 +23,23 @@
 <category>代謝健康</category>
 <category>唐雲華</category>
 <description>不少民眾控制食量卻發現體重沒降，擔心白忙一場。西園醫院家醫科主治醫師唐雲華引述《Nature Aging》研究指出，每天少吃約14%熱量持續2年，仍有助降慢性發</description>
+</item>
+<item>
+<title>Twitter創辦人一天只吃一餐！多西傍晚才進食 自認做事更有效率</title>
+<link>https://health.tvbs.com.tw/regimen/368034</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368034</guid>
+<pubDate>Sat, 12 Dec 2026 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>早餐</category>
+<category>間歇性斷食</category>
+<category>限時進食</category>
+<category>減重</category>
+<category>健康飲食</category>
+<category>生活習慣</category>
+<category>傑克．多西</category>
+<description>科技巨擘Twitter創辦人傑克．多西（Jack Dorsey），曾分享一天只吃一餐，傍晚時，他會大快朵頤，樂於享受一天只吃一餐，所帶來的大量空閒時間，能投入其</description>
 </item>
 <item>
 <title>打呼超大聲？有沒有睡眠呼吸中止症看臉就知道！小心失智、高血糖</title>
@@ -1727,24 +1744,6 @@
 <category>李建廷</category>
 <category>黃文謙</category>
 <description>經常腹痛、腹脹，甚至全身痠痛、疲倦、睡不好，跑了好幾個科別檢查，抽血、影像檢查卻都找不到明確異常，究竟問題出在哪裡？醫師提醒，身體不舒服不一定都能在器官結構上找</description>
-</item>
-<item>
-<title>洗腎免常跑醫院！57歲導演「睡前10分鐘」洗肚子 5年存活近7成</title>
-<link>https://health.tvbs.com.tw/medical/367988</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/367988</guid>
-<pubDate>Tue, 08 Dec 2026 13:58:00 +0800</pubDate>
-<dc:creator>高麗玲</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>洗腎</category>
-<category>腹膜透析</category>
-<category>腎臟病</category>
-<category>居家醫療</category>
-<category>張文瀚</category>
-<category>林承叡</category>
-<category>吳鴻來</category>
-<category>黃導演</category>
-<description>全台逾6成新發洗腎為65歲以上長者，卻僅5%選用居家腹膜透析。馬偕紀念醫院腎臟內科主任林承叡今（12/8）發表16年研究證實，高齡在家「洗肚子」不增感染風險，5</description>
 </item>
 </channel>
 </rss>
