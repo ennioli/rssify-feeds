@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 14 Dec 2026 10:56:45 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:57:15 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>睡不著該吃GABA還是安眠藥？分水嶺在「這幾種狀況」出現別硬撐</title>
+<link>https://health.tvbs.com.tw/medical/368124</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368124</guid>
+<pubDate>Mon, 14 Dec 2026 19:10:00 +0800</pubDate>
+<dc:creator>戎華儀</dc:creator>
+<category>medical</category>
+<category>medical</category>
+<category>editor</category>
+<category>失眠</category>
+<category>GABA</category>
+<category>安眠藥</category>
+<category>GABA受體</category>
+<category>GABA效果</category>
+<category>助眠食物</category>
+<category>GABA含量</category>
+<description>GABA是一種人體會自行分泌，同時存在於原型食物中，有幫助睡眠的效果，近年被添加在食品中，本文分析失眠的人該如何判斷可以吃GABA或安眠藥。 GABA和安眠藥怎</description>
+</item>
 <item>
 <title>日本A流最近超嚴重！全程自駕仍感染！醫揭最易忽略的傳染破口</title>
 <link>https://health.tvbs.com.tw/medical/368122</link>
@@ -1738,24 +1756,6 @@
 <category>呼吸吐納</category>
 <category>鄒瑋倫</category>
 <description>秋冬溫差劇烈，容易引發血管收縮與胸悶不適，中醫強調「心主血脈」，此時更需加強秋冬養心。中醫師鄒瑋倫分享一套結合西方筋膜線與中醫經絡的「同手同腳企鵝走路」護心運動</description>
-</item>
-<item>
-<title>入冬中風高峰來了！台大中風加護病房滿床 醫授救命3招</title>
-<link>https://health.tvbs.com.tw/medical/368024</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368024</guid>
-<pubDate>Wed, 09 Dec 2026 16:11:00 +0800</pubDate>
-<dc:creator>高麗玲</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>溫差</category>
-<category>腦中風</category>
-<category>暖冬</category>
-<category>溶栓治療</category>
-<category>黃金治療時間</category>
-<category>中風預防</category>
-<category>陳龍</category>
-<category>湯頌君</category>
-<description>暖冬溫差劇變讓急診室拉起腦中風警報，連台大醫院中風加護病房近期都已相當滿。雙和醫院神經內科顧問醫師陳龍提醒，全台逾7成患者錯失黃金4.5小時，避開觀望、自駕與猶</description>
 </item>
 </channel>
 </rss>

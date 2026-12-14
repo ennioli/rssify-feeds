@@ -5,8 +5,15 @@
 <link>https://tw.news.yahoo.com/rss/health</link>
 <description>瀏覽 Yahoo奇摩新聞上的健康頭條新聞及最新動態。尋找相關新聞報導、影音、照片和分析意見。 — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 14 Dec 2026 10:56:45 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:57:15 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/yahoo-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>狂震肥肉能瘦小腹？醫揭密：流汗≠燃脂　「4習慣」才真消脂</title>
+<link>https://tw.news.yahoo.com/%E7%8B%82%E9%9C%87%E8%82%A5%E8%82%89%E8%83%BD%E7%98%A6%E5%B0%8F%E8%85%B9-%E9%86%AB%E6%8F%AD%E5%AF%86-%E6%B5%81%E6%B1%97-%E7%87%83%E8%84%82-4%E7%BF%92%E6%85%A3-110100437.html</link>
+<guid isPermaLink="false">https://tw.news.yahoo.com/%E7%8B%82%E9%9C%87%E8%82%A5%E8%82%89%E8%83%BD%E7%98%A6%E5%B0%8F%E8%85%B9-%E9%86%AB%E6%8F%AD%E5%AF%86-%E6%B5%81%E6%B1%97-%E7%87%83%E8%84%82-4%E7%BF%92%E6%85%A3-110100437.html</guid>
+<pubDate>Mon, 14 Dec 2026 11:01:00 +0800</pubDate>
+<description>胸腔暨重症醫師黃軒指出，單獨使用甩脂機或全身震動訓練無法有效減重與消除腹部脂肪，市面上產品宣稱的瘦身效果多為暫時性水分流失或肌肉收縮。若想真正擺脫小腹，專家建議應落實熱量赤字、攝取充足蛋白質並搭配阻力訓練、增加有氧運動，同時保持規律作息與充足睡眠，才能健康且有效地管理體脂肪。</description>
+</item>
 <item>
 <title>冬天腳冷做2NG行為「6旬男竟洗腎」　 醫揭「4招」護腎</title>
 <link>https://tw.news.yahoo.com/%E5%86%AC%E5%A4%A9%E8%85%B3%E5%86%B7%E5%81%9A2ng%E8%A1%8C%E7%82%BA-6%E6%97%AC%E7%94%B7%E7%AB%9F%E6%B4%97%E8%85%8E-%E9%86%AB%E6%8F%AD-4%E6%8B%9B-%E8%AD%B7%E8%85%8E-092944038.html</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">https://tw.news.yahoo.com/%E7%99%BD%E9%A3%AF%E6%AF%94%E7%B3%96%E6%9B%B4%E5%82%B7%E8%A1%80%E7%B3%96-%E6%88%92%E6%8E%89%E8%82%9D%E8%84%82%E8%82%AA%E5%B0%91-%E5%8D%8A-065811007.html</guid>
 <pubDate>Wed, 09 Dec 2026 06:58:11 +0800</pubDate>
 <description>家醫科醫師李思賢在臉書分享，許多人戒除甜食後仍只吃白飯，但白飯在體內最終會轉化為葡萄糖，等量白飯的升糖速度反而比砂糖快。他指出糖類同時含有果糖，果糖主要由肝臟代謝，過量時會轉為脂肪堆積在肝臟內。他強調沒有食物絕對禁止，關鍵在於份量與頻率的控制。</description>
-</item>
-<item>
-<title>45歲前就罹糖尿病？研究揭「飲食加運動」54%達緩解</title>
-<link>https://tw.news.yahoo.com/45%E6%AD%B2%E5%89%8D%E5%B0%B1%E7%BD%B9%E7%B3%96%E5%B0%BF%E7%97%85-%E7%A0%94%E7%A9%B6%E6%8F%AD-%E9%A3%B2%E9%A3%9F%E5%8A%A0%E9%81%8B%E5%8B%95-54-%E9%81%94%E7%B7%A9%E8%A7%A3-061111749.html</link>
-<guid isPermaLink="false">https://tw.news.yahoo.com/45%E6%AD%B2%E5%89%8D%E5%B0%B1%E7%BD%B9%E7%B3%96%E5%B0%BF%E7%97%85-%E7%A0%94%E7%A9%B6%E6%8F%AD-%E9%A3%B2%E9%A3%9F%E5%8A%A0%E9%81%8B%E5%8B%95-54-%E9%81%94%E7%B7%A9%E8%A7%A3-061111749.html</guid>
-<pubDate>Wed, 09 Dec 2026 06:11:11 +0800</pubDate>
-<description>年輕型第二型糖尿病患者有機會透過飲食與運動改善病況！一項研究發現，結合低熱量飲食及有計畫性運動，半年內有54%患者達到糖化血色素低於6.5%、連續12周未使用降血糖藥的緩解目標，達標率是一般衛教組的13.5倍。</description>
 </item>
 </channel>
 </rss>
