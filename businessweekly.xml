@@ -5,8 +5,43 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:23:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:31:06 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>晶片走私就是會發生、中國進入台灣美將束手無策！盧特尼克聽證會重點一次看</title>
+<link>https://www.businessweekly.com.tw/international/blog/3023815</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023815</guid>
+<pubDate>Fri, 18 Dec 2026 11:52:46 +0800</pubDate>
+<dc:creator>陳宜伶 編譯</dc:creator>
+<category>international</category>
+<category>國際</category>
+<category>全球話題</category>
+<category>商務部</category>
+<category>黃仁勳</category>
+<category>AI晶片</category>
+<category>輝達</category>
+<category>盧特尼克</category>
+<category>rssify:score=4</category>
+<description>盧特尼克參議院聽證會重點：Megaspeed為何拖到11月才列入實體清單？他把責任推給貝森特，並再次點名台積電與台灣風險。聽證會期間輝達股價逆勢反彈逾11%。
+
+[rssify 4/5] 美國晶片管制聽證會點名台積電與台灣風險，屬國際經濟對台灣產業的影響。</description>
+</item>
+<item>
+<title>記憶體越賺錢，投資人越該擔心？美光87%毛利率背後的景氣循環考驗</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023814</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023814</guid>
+<pubDate>Fri, 18 Dec 2026 10:57:58 +0800</pubDate>
+<dc:creator>黃苡宣 編譯</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>財報</category>
+<category>記憶體</category>
+<category>rssify:score=4</category>
+<description>美光單季營收年增366%、調整後毛利率達87%，財報優於預期，股價卻在盤後重挫。AI需求推升記憶體價格，美光2027年HBM已全數售罄，客戶更紛紛簽訂長約鎖定貨源。儘管美光看好供不應求延續至2028年
+
+[rssify 4/5] 分析美光財報與記憶體景氣循環，屬產業與公司經營分析，雖帶有投資人視角。</description>
+</item>
 <item>
 <title>央行終結利率連10凍！新台幣貶破33元、外食費連6個月漲逾3%，升半碼壓得住通膨？</title>
 <link>https://www.businessweekly.com.tw/focus/blog/3023809</link>
@@ -1640,38 +1675,6 @@
 <description>日企柯尼卡美能達推出內部兼職，員工不必調職，每月支援其他部門20小時可多領10萬日圓。兩輪試行36件需求媒合27件，連原主管都意外受惠。
 
 [rssify 4/5] 日企內部兼職制度為公司經營管理案例，值得參考。</description>
-</item>
-<item>
-<title>不負責運算，卻決定AI能跑多遠！功率半導體大洗牌，下一波競爭看什麼？</title>
-<link>https://www.businessweekly.com.tw/business/blog/3023525</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023525</guid>
-<pubDate>Wed, 04 Nov 2026 17:17:07 +0800</pubDate>
-<dc:creator>蘇子芸</dc:creator>
-<category>business</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>財經</category>
-<category>rssify:score=4</category>
-<description>隨著AI資料中心用電需求攀升，如何提高電力轉換效率、減少能源損耗，逐漸成為科技業的重要課題，也讓功率半導體重新受到關注。
-
-[rssify 4/5] AI資料中心帶動功率半導體產業競爭分析，符合產業分析。</description>
-</item>
-<item>
-<title>4年前急裁員，今年忙到熬通宵！華爾街在中國賺到錢了嗎？</title>
-<link>https://www.businessweekly.com.tw/international/blog/3023524</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023524</guid>
-<pubDate>Wed, 04 Nov 2026 15:35:38 +0800</pubDate>
-<dc:creator>黃苡宣 編譯</dc:creator>
-<category>international</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>國際</category>
-<category>rssify:score=3</category>
-<description>香港IPO熱潮讓華爾街忙翻，但中國AI股重挫4成、企業出海獲利存疑。中港金融市場現況如何？華爾街賺得不多，為何仍不走？
-
-[rssify 3/5] 分析華爾街在中港市場的獲利與中國 AI 股，屬國際經濟與產業經營分析。</description>
 </item>
 </channel>
 </rss>
