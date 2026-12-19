@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:14:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:15:39 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>事後避孕藥將試辦雙軌制 經線上評估可到指定藥局購買</title>
+<link>https://health.tvbs.com.tw/medical/368267</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368267</guid>
+<pubDate>Sun, 20 Dec 2026 03:09:00 +0800</pubDate>
+<dc:creator>戎華儀</dc:creator>
+<category>medical</category>
+<category>medical</category>
+<category>緊急事後避孕藥</category>
+<category>事後避孕藥</category>
+<category>避孕藥</category>
+<category>藥師指示藥</category>
+<category>處方藥</category>
+<category>事後避孕藥雙軌制</category>
+<category>社區藥局</category>
+<category>石崇良</category>
+<description>衛生福利部部長石崇良日前表示，事後避孕藥的管理將朝向「雙軌制」，除現行的醫師處方藥之外，將試辦開放「藥師指示用藥」。食品藥物管理署表示，預計2027年第一季公布</description>
+</item>
 <item>
 <title>75歲仍一次跑10公里！李龍騰醫師公開「活力餐桌」藏在日常選項</title>
 <link>https://health.tvbs.com.tw/regimen/368206</link>
@@ -1750,24 +1768,6 @@
 <category>冬季保健</category>
 <category>廖國興</category>
 <description>日本91歲常陸宮正仁親王突站不起身，第3天確診腦梗塞。台北市立萬芳醫院神經外科主治醫師廖國興提醒，部分中風未必手腳無力，而是以平衡異常、站或走不穩表現；冬日護腦</description>
-</item>
-<item>
-<title>幹細胞權威洪士杰63歲辭世！曾1天睡不到2小時 醫：長期睡太少從頭到腳都傷</title>
-<link>https://health.tvbs.com.tw/sleep/368149</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/sleep/368149</guid>
-<pubDate>Tue, 15 Dec 2026 18:34:00 +0800</pubDate>
-<dc:creator>戎華儀</dc:creator>
-<category>sleep</category>
-<category>sleep</category>
-<category>洪士杰</category>
-<category>幹細胞研究</category>
-<category>睡眠不足</category>
-<category>睡太少影響</category>
-<category>注意力不集中</category>
-<category>喝咖啡提神</category>
-<category>深度睡眠</category>
-<category>黃茂軒</category>
-<description>幹細胞研究權威、中國醫藥大學附設醫院整合幹細胞中心主任洪士杰日前過世，享年63歲，生前長期致力結合醫學研究和臨床治療，希望將研究成果實際應用在病患身上，做研究投</description>
 </item>
 </channel>
 </rss>
