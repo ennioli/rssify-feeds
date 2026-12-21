@@ -5,8 +5,25 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:27:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:31:15 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>與台積電競爭17年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023831</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023831</guid>
+<pubDate>Mon, 21 Dec 2026 17:56:22 +0800</pubDate>
+<dc:creator>林妤柔</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>中芯</category>
+<category>台積電</category>
+<category>晶片</category>
+<category>rssify:score=4</category>
+<description>中芯國際共同創辦人謝志峰近日接受中媒騰訊網專訪，在被問到台積電最難被複製的是什麼？他認為是台積電的文化，這不是單純的技術，而是客戶信任、準時交貨與提前布局下一代技術的能力。
+
+[rssify 4/5] 中芯共同創辦人分析台積電難以複製的文化、客戶信任與技術布局，屬產業與公司經營分析。</description>
+</item>
 <item>
 <title>Nike越打折竟越賣不動，On、Hoka卻在中國雙位數成長！昔日霸主做錯什麼</title>
 <link>https://www.businessweekly.com.tw/business/blog/3023829</link>
@@ -1667,22 +1684,6 @@
 <description>黃仁勳離開輝達，AI霸主地位還能維持多久？《商周》獨家訪問外資分析師與供應鏈高層，揭露輝達至少還有兩年領先優勢，但Google、AMD正伺機搶市占。2028年後，AI產業恐迎來大洗牌。
 
 [rssify 4/5] 訪談分析師與供應鏈，評估輝達、Google、AMD的AI產業競爭格局，屬產業經營分析。</description>
-</item>
-<item>
-<title>ASIC是什麼？概念股有哪些？與GPU差異、台灣供應鏈一次看</title>
-<link>https://www.businessweekly.com.tw/business/blog/3023569</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023569</guid>
-<pubDate>Fri, 13 Nov 2026 17:24:19 +0800</pubDate>
-<dc:creator>李若綈 整理</dc:creator>
-<category>business</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>財經</category>
-<category>rssify:score=3</category>
-<description>ASIC是什麼？ASIC是為特定用途開發的客製化晶片，隨著Google、Amazon等科技大廠投入自研AI晶片，ASIC概念股受到市場關注。本文整理ASIC與GPU、CPU的差異、優缺點、AI應用、台灣ASIC概念股與供應鏈，以及2026年產業發展趨勢。
-
-[rssify 3/5] 分析ASIC與GPU差異及台灣供應鏈與產業趨勢，屬產業分析，但含概念股投資導向。</description>
 </item>
 </channel>
 </rss>
