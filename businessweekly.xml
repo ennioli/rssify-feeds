@@ -5,8 +5,26 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:31:15 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:38:53 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>「史上最嚴」美國晶片管制過關！3大法案怎麼管？輝達、台廠供應鏈有什麼衝擊？</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023836</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023836</guid>
+<pubDate>Tue, 22 Dec 2026 15:36:06 +0800</pubDate>
+<dc:creator>黃苡宣 編譯</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>輝達</category>
+<category>供應鏈</category>
+<category>晶片</category>
+<category>管制</category>
+<category>rssify:score=5</category>
+<description>美國眾議院以331票對0票通過晶片出口管制法案，涵蓋AI晶片禁售、流向追蹤及半導體設備限制。3大法案如何影響輝達、台灣伺服器廠？為何明年晶片管制恐再收緊？
+
+[rssify 5/5] 分析美國晶片管制法案對台廠供應鏈與伺服器廠的衝擊，正是國際經濟對台灣的影響。</description>
+</item>
 <item>
 <title>與台積電競爭17年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調</title>
 <link>https://www.businessweekly.com.tw/business/blog/3023831</link>
@@ -1668,22 +1686,6 @@
 <description>黃仁勳卸下輝達執行長職務，但他引領的技術突破卻改變了人類科技史。從GPU、CUDA、AI晶片市場到AI工廠，本文盤點他33年來的五大歷史性突破，以及如何改寫全球半導體產業與台灣電子五哥的命運。
 
 [rssify 3/5] 盤點黃仁勳33年對半導體產業與台灣電子業的影響，屬產業與公司分析。</description>
-</item>
-<item>
-<title>失去黃仁勳，輝達還能稱霸幾年？Google、超微誰是下一任AI盟主？</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023572</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023572</guid>
-<pubDate>Sat, 14 Nov 2026 15:41:49 +0800</pubDate>
-<dc:creator>劉燿瑜</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=4</category>
-<description>黃仁勳離開輝達，AI霸主地位還能維持多久？《商周》獨家訪問外資分析師與供應鏈高層，揭露輝達至少還有兩年領先優勢，但Google、AMD正伺機搶市占。2028年後，AI產業恐迎來大洗牌。
-
-[rssify 4/5] 訪談分析師與供應鏈，評估輝達、Google、AMD的AI產業競爭格局，屬產業經營分析。</description>
 </item>
 </channel>
 </rss>
