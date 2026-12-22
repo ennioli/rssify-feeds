@@ -5,7 +5,7 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:38:53 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:39:26 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>「史上最嚴」美國晶片管制過關！3大法案怎麼管？輝達、台廠供應鏈有什麼衝擊？</title>
@@ -24,6 +24,57 @@
 <description>美國眾議院以331票對0票通過晶片出口管制法案，涵蓋AI晶片禁售、流向追蹤及半導體設備限制。3大法案如何影響輝達、台灣伺服器廠？為何明年晶片管制恐再收緊？
 
 [rssify 5/5] 分析美國晶片管制法案對台廠供應鏈與伺服器廠的衝擊，正是國際經濟對台灣的影響。</description>
+</item>
+<item>
+<title>台廠生意越好卻越缺錢？央行揭台灣AI榮景5大隱憂</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023835</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023835</guid>
+<pubDate>Tue, 22 Dec 2026 10:22:30 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>融資</category>
+<category>AI</category>
+<category>產業</category>
+<category>現金流</category>
+<category>rssify:score=5</category>
+<description>AI紅利帶動台灣今年經濟成長率上修至13.5%，創近50年新高。央行示警AI產業5大不確定性，包括現金流缺口、債務融資及循環投資風險。中國加速AI自主化，若擴大非美市場市占率，恐排擠台廠訂單、加劇競爭
+
+[rssify 5/5] 央行分析台灣 AI 產業的現金流、債務融資與訂單風險，直接涉及產業經營與國際經濟對台影響。</description>
+</item>
+<item>
+<title>哪3個行業最會賺？前10月平均總薪資破百萬，最高年增逾14％</title>
+<link>https://www.businessweekly.com.tw/careers/blog/3023834</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/careers/blog/3023834</guid>
+<pubDate>Tue, 22 Dec 2026 09:58:50 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>careers</category>
+<category>職場</category>
+<category>金融保險業</category>
+<category>薪資</category>
+<category>電子零組件製造業</category>
+<category>薪資中位數</category>
+<category>rssify:score=3</category>
+<description>哪些行業還沒到年底，平均總薪資就已破百萬？2026年前10月，電子零組件製造業平均領137.6萬元、金融及保險業122.4萬元、電腦電子光學製品製造業107.4萬元。
+
+[rssify 3/5] 以各行業平均總薪資反映產業景氣與獲利差異，可作產業分析參考，但偏薪資資訊。</description>
+</item>
+<item>
+<title>美眾院一致通過對中晶片管制案，送交川普簽署</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023833</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023833</guid>
+<pubDate>Tue, 22 Dec 2026 09:42:31 +0800</pubDate>
+<dc:creator>李彥瑾</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>晶片出口管制</category>
+<category>AI晶片</category>
+<category>rssify:score=4</category>
+<description>美國國會通過對中晶片出口管制法案，眾議院以331票對0票放行，尚未成法。法案擬加強先進AI晶片出口審查、驗證晶片流向，並推動荷蘭、日本等盟國限縮對中國出口半導體設備。
+
+[rssify 4/5] 美國對中晶片出口管制牽動半導體供應鏈，屬影響台灣的國際經濟議題，但摘要未直接談台灣。</description>
 </item>
 <item>
 <title>與台積電競爭17年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調</title>
@@ -1638,54 +1689,6 @@
 <description>黃仁勳辭職，引發董事會治理的討論。學者認為，要從四個檢驗點來看懂輝達這場治理大考。
 
 [rssify 3/5] 從輝達案例討論董事會治理，屬公司經營分析，符合所求。</description>
-</item>
-<item>
-<title>股東員工連署，要黃仁勳復職！從蘋果到星巴克，看明星執行長去職的下場</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023575</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023575</guid>
-<pubDate>Sun, 15 Nov 2026 09:51:05 +0800</pubDate>
-<dc:creator>楊少強</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳去職，輝達會失去什麼？從賈伯斯2度離開蘋果、迪士尼停滯20年，到微軟、奇異巔峰交棒後的衰退，這篇文章拆解明星執行長離開後的公司命運，歸納出企業接班必須記住的3個教訓。
-
-[rssify 3/5] 以明星執行長去職與企業接班為題做公司經營分析，符合所求。</description>
-</item>
-<item>
-<title>黃仁勳嫌她不懂戰略，3個月後她接棒CEO！輝達不當金主，晶片還賣得動？</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023574</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023574</guid>
-<pubDate>Sat, 14 Nov 2026 16:35:09 +0800</pubDate>
-<dc:creator>KP</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=4</category>
-<description>黃仁勳離職後，曾被他批評的財務長柯蕾絲接掌輝達。《華爾街日報》揭露兩人因AI晶片融資擔保爆發衝突。當輝達借錢給客戶買自家晶片，AI需求是真成長還是資金撐起的繁榮？解析輝達接班後的五大觀察重點。
-
-[rssify 4/5] 分析輝達CEO接班與AI晶片融資模式，屬公司經營分析與AI產業需求議題。</description>
-</item>
-<item>
-<title>黃仁勳33年傳奇執行長生涯，改變全世界的五件事</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023573</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023573</guid>
-<pubDate>Sat, 14 Nov 2026 15:54:14 +0800</pubDate>
-<dc:creator>劉燿瑜</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳卸下輝達執行長職務，但他引領的技術突破卻改變了人類科技史。從GPU、CUDA、AI晶片市場到AI工廠，本文盤點他33年來的五大歷史性突破，以及如何改寫全球半導體產業與台灣電子五哥的命運。
-
-[rssify 3/5] 盤點黃仁勳33年對半導體產業與台灣電子業的影響，屬產業與公司分析。</description>
 </item>
 </channel>
 </rss>
