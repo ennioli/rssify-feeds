@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:44:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:45:18 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>83歲婦淋巴癌多次復發！接受CAR-T治療後達完全緩解 健保已給付部分療程</title>
+<link>https://health.tvbs.com.tw/cancer/368360</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/cancer/368360</guid>
+<pubDate>Wed, 23 Dec 2026 18:32:00 +0800</pubDate>
+<dc:creator>許寶仁</dc:creator>
+<category>cancer</category>
+<category>cancer</category>
+<category>淋巴癌</category>
+<category>CAR-T細胞治療</category>
+<category>血液腫瘤</category>
+<category>免疫治療</category>
+<category>復發癌症</category>
+<category>彭渝森</category>
+<category>余垣斌</category>
+<category>林世強</category>
+<description>洗澡摸到脖子腫塊、腋下或鼠蹊部不明腫脹，當心可能是淋巴癌警訊！83歲吳女士2023年確診侵襲性B細胞淋巴癌，歷經多次治療仍反覆復發，後接受CAR-T細胞治療，P</description>
+</item>
 <item>
 <title>喝無糖豆漿難補骨！加「這1匙」鈣吸收飆3倍，忌搭1營養素</title>
 <link>https://health.tvbs.com.tw/nutrition/368359</link>
@@ -1743,23 +1761,6 @@
 <category>胡延薇</category>
 <category>陳柏霖</category>
 <description>AI已經成為許多人心情不好時陪聊天、排遣和諮詢的對象，諮商心理師公會全國聯合會調查發現，有過半數的受訪者在面對情緒困擾時會優先詢問AI，但信任程度只有30%，呼</description>
-</item>
-<item>
-<title>青菜要先洗還是先切？研究揭營養流失真相 維生素C恐少7成</title>
-<link>https://health.tvbs.com.tw/nutrition/368248</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/nutrition/368248</guid>
-<pubDate>Fri, 18 Dec 2026 13:01:00 +0800</pubDate>
-<dc:creator>郭庚儒</dc:creator>
-<category>nutrition</category>
-<category>nutrition</category>
-<category>洗青菜</category>
-<category>切青菜</category>
-<category>維生素C</category>
-<category>葉酸</category>
-<category>高麗菜</category>
-<category>烹飪方法</category>
-<category>林世航</category>
-<description>許多人從小被教育，青菜要先洗再切，避免青菜的營養素被水沖掉而流失，這個說法到底是對的嗎？營養師林世航指出，先切再洗確實會造成部分營養素流失，但洗切順序並非影響營</description>
 </item>
 </channel>
 </rss>
