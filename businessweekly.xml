@@ -5,8 +5,80 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 22 Dec 2026 14:39:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:44:47 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>黃仁勳復職首度專訪》談輝達接班、晶片「只租不賣」，6大重點一次看</title>
+<link>https://www.businessweekly.com.tw/international/blog/3023847</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023847</guid>
+<pubDate>Wed, 23 Dec 2026 16:39:12 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>international</category>
+<category>國際</category>
+<category>全球話題</category>
+<category>輝達</category>
+<category>晶片</category>
+<category>AI</category>
+<category>黃仁勳</category>
+<category>rssify:score=4</category>
+<description>輝達執行長黃仁勳因婚外情風波請辭又回任後，首度接受專訪，除了再度認錯，也談到為何不指定接班人、晶片「只租不賣」的背後盤算，以及如何帶領60人管理團隊。
+
+[rssify 4/5] 輝達執行長專訪談接班、晶片租賃與管理方式，屬產業與公司經營分析。</description>
+</item>
+<item>
+<title>在7-11裡吃A5和牛小火鍋，超商龍頭這次又想做什麼？</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023846</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023846</guid>
+<pubDate>Wed, 23 Dec 2026 16:10:07 +0800</pubDate>
+<dc:creator>蔡茹涵</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>超商</category>
+<category>全聯</category>
+<category>統一超</category>
+<category>火鍋</category>
+<category>rssify:score=5</category>
+<description>7-Eleven推出全台超商首家常設火鍋吧，從賣食材跨足餐飲服務，與全聯過去的火鍋快閃店有何不同？拆解統一超如何透過大型門市測試新商模，尋找下一個能在7,300多家門市放大的生意。
+
+[rssify 5/5] 拆解統一超以常設火鍋吧測試新商模，正中台灣通路零售轉型與公司經營分析。</description>
+</item>
+<item>
+<title>公司治理風暴未散，輝達遭標普降評至「AA-」</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023843</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023843</guid>
+<pubDate>Wed, 23 Dec 2026 10:21:58 +0800</pubDate>
+<dc:creator>李彥瑾</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>Nvidia</category>
+<category>黃仁勳</category>
+<category>標普</category>
+<category>輝達</category>
+<category>信用評等</category>
+<category>rssify:score=3</category>
+<description>人工智慧（AI）晶片龍頭輝達（NVIDIA）（NVDA.US）深陷公司治理風暴，又因涉嫌違反美國晶片出口管制遭調查。國際信評機構標普全球評級（S&amp;P Global Ratings）22日宣布，
+
+[rssify 3/5] 標普因公司治理風暴與出口管制調查調降輝達評等，屬公司經營動態。</description>
+</item>
+<item>
+<title>「最近感覺像真的被公車撞了」 黃仁勳復職首度專訪，揭輝達新商業模式與接班計畫</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023841</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023841</guid>
+<pubDate>Wed, 23 Dec 2026 08:02:29 +0800</pubDate>
+<dc:creator>商周編輯處</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>焦點人物</category>
+<category>黃仁勳</category>
+<category>晶片</category>
+<category>輝達</category>
+<category>rssify:score=4</category>
+<description>黃仁勳最新專訪重點整理！從婚外情反省、輝達接班人計畫、晶片租賃新商業模式，到AI開源模型戰略與60位直屬主管的管理哲學，看黃仁勳如何重新定位輝達、重建信任。
+
+[rssify 4/5] 專訪整理輝達晶片租賃新商業模式、接班與AI開源策略，屬公司與產業分析。</description>
+</item>
 <item>
 <title>「史上最嚴」美國晶片管制過關！3大法案怎麼管？輝達、台廠供應鏈有什麼衝擊？</title>
 <link>https://www.businessweekly.com.tw/focus/blog/3023836</link>
@@ -1625,70 +1697,6 @@
 <description>輝達換帥風暴下，商周走進台灣供應鏈第一線。兆元宴老董直言「我還真的不擔心」：Vera Rubin平台已經出貨，能見度看到2028年底，台廠也已提早布局ASIC伺服器，分散全押GPU的風險。
 
 [rssify 4/5] 專訪台灣供應鏈業者談輝達換帥對AI伺服器產業的影響，屬產業與公司經營分析、國際情勢對台灣的影響。</description>
-</item>
-<item>
-<title>黃仁勳走下神壇，還回得去嗎？3道信任裂痕：AI造神時代終結</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023580</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023580</guid>
-<pubDate>Mon, 16 Nov 2026 11:31:32 +0800</pubDate>
-<dc:creator>鄭郁萌</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳請辭輝達執行長，33年神話終結。從強人領導風格、員工與股東力挺，到內部權力、商業默契及政治信任3道裂痕，本文全面解析黃仁勳即使重返輝達，為何也難回到過去。
-
-[rssify 3/5] 解析輝達領導層變動與信任裂痕，屬公司經營分析，但較偏人物與權力，與台灣的直接關聯較弱。</description>
-</item>
-<item>
-<title>黃仁勳辭職，為何讓台灣人如此不捨？《紐時》揭「仁來瘋」背後的特殊情感</title>
-<link>https://www.businessweekly.com.tw/international/blog/3023579</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023579</guid>
-<pubDate>Mon, 16 Nov 2026 10:38:11 +0800</pubDate>
-<dc:creator>中央社</dc:creator>
-<category>international</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>國際</category>
-<category>rssify:score=3</category>
-<description>黃仁勳辭去輝達執行長，消息震撼台灣，連御用髮型師都難過得無法入眠。《紐約時報》揭露他如何靠多年經營的人脈，贏得台灣供應鏈信任。如今他離開，台灣民眾不捨，也引發對台積電未來的關注。
-
-[rssify 3/5] 黃仁勳離任對台灣供應鏈與台積電的影響,屬國際與產業經營分析,但偏人物情感面。</description>
-</item>
-<item>
-<title>輝達年砸逾1億元遊說，黃仁勳到底踩了什麼政治坑？關鍵在這兩個男人</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023577</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023577</guid>
-<pubDate>Sun, 15 Nov 2026 09:59:17 +0800</pubDate>
-<dc:creator>管婺媛</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>川普公開力挺，黃仁勳仍在3天後辭去輝達執行長。輝達1年遊說近500萬美元，為何單押總統還不夠？從華府鷹派與交易派的角力，看懂黃仁勳踩到的政治坑。
-
-[rssify 3/5] 輝達遊說與政治風險屬公司經營分析，並涉及國際經濟與地緣政治，對台灣供應鏈有間接影響。</description>
-</item>
-<item>
-<title>「董事會」到底該管什麼？黃仁勳下台，輝達的公司治理考題才開始</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023576</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023576</guid>
-<pubDate>Sun, 15 Nov 2026 09:56:06 +0800</pubDate>
-<dc:creator>陳泳丞</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳辭職，引發董事會治理的討論。學者認為，要從四個檢驗點來看懂輝達這場治理大考。
-
-[rssify 3/5] 從輝達案例討論董事會治理，屬公司經營分析，符合所求。</description>
 </item>
 </channel>
 </rss>
