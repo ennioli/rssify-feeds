@@ -5,7 +5,7 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:42:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:43:07 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>薑母鴨、燒酒雞、羊肉爐酒精會蒸發吃下肚不多？醫曝真相：揮發比例沒有你以為的多</title>
@@ -24,6 +24,24 @@
 <category>心房顫動</category>
 <category>凌濼傑</category>
 <description>冬天是適合吃薑母鴨、羊肉爐、燒酒雞的時節，對於有心血管疾病的人來說，這些進補料理有酒精，而且揮發掉的可能沒有我們以為得多，會增加心血管事件發生的風險。心血管內科</description>
+</item>
+<item>
+<title>你以為空氣很好其實吸滿毒？空品綠燈「嚴重低估」孕婦孩子天天吸 早產風險飆2.8倍</title>
+<link>https://health.tvbs.com.tw/medical/368341</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368341</guid>
+<pubDate>Wed, 23 Dec 2026 12:36:00 +0800</pubDate>
+<dc:creator>許佳惠</dc:creator>
+<category>medical</category>
+<category>medical</category>
+<category>空氣污染</category>
+<category>PM2.5</category>
+<category>早產風險</category>
+<category>AQHI指標</category>
+<category>葉光芃</category>
+<category>黃建霈</category>
+<category>陳菁徽</category>
+<category>劉建國</category>
+<description>台灣少子女化問題日益嚴峻，今年新生兒預估僅9.3萬人再創新低，死亡人數卻年年攀升超過20萬人，「生不如死」的人口警訊敲響健康台灣的警鐘。台灣婦產科醫學會、台灣周</description>
 </item>
 <item>
 <title>早晨手麻別狂甩手！中醫「晨起手麻真相」：不是血液循環差，神經恐已被壓扁</title>
@@ -1744,24 +1762,6 @@
 <category>羅佳琳</category>
 <category>江秉穎</category>
 <description>國際上股市震盪，讓不少投資族看了更容易睡不好，有的人還可能因為投資操作應變不及被套牢，心理上壓力更大，專長睡眠醫學的耳鼻喉科醫師江秉穎日前在《健康2.0》節目中</description>
-</item>
-<item>
-<title>金價跌破4000美元可撿便宜？賴憲政認為時間還沒到 等3200分批買進</title>
-<link>https://health.tvbs.com.tw/review/368236</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/review/368236</guid>
-<pubDate>Thu, 17 Dec 2026 19:47:00 +0800</pubDate>
-<dc:creator>戎華儀</dc:creator>
-<category>review</category>
-<category>review</category>
-<category>黃金</category>
-<category>金價</category>
-<category>投資避險工具</category>
-<category>黃金存摺</category>
-<category>黃金ETF</category>
-<category>美元</category>
-<category>美元保單</category>
-<category>賴憲政</category>
-<description>台北股市今年震盪頗多，讓膽子不大的投資人心情也震盪，有的人為此想尋找更穩當的投資工具，黃金長期以來被認為是「避險王」，不料今年的金價走勢也有明顯起伏，證券分析師</description>
 </item>
 </channel>
 </rss>
