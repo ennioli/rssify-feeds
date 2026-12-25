@@ -5,8 +5,23 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:27:06 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:27:35 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>每天刷牙還是蛀牙？牙醫揭瑞典研究新發現 做對1動作蛀牙降26%</title>
+<link>https://health.tvbs.com.tw/review/368395</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/review/368395</guid>
+<pubDate>Sat, 26 Dec 2026 00:15:00 +0800</pubDate>
+<dc:creator>朱育嫻</dc:creator>
+<category>review</category>
+<category>review</category>
+<category>刷牙技巧</category>
+<category>蛀牙</category>
+<category>含氟牙膏</category>
+<category>泡泡牙線法</category>
+<category>李家君</category>
+<description>每天乖乖刷牙卻還是頻繁蛀牙？全球高達半數人口深受口腔疾病所苦！健康主播鄭凱云在網路節目《如果云知道》邀請牙科醫師李家君翻轉傳統迷思，刷完牙後立刻把嘴巴漱得太乾淨</description>
+</item>
 <item>
 <title>馬鈴薯不削皮更健康？「1煮法」糖尿病風險高20% 醫揭3吃法最安心</title>
 <link>https://health.tvbs.com.tw/nutrition/368265</link>
@@ -1751,24 +1766,6 @@
 <category>產氣食物</category>
 <category>曾建銘</category>
 <description>金鐘影后鍾欣凌近日出席活動時透露，3個月前因疝氣接受手術，整整瘦了10公斤，並在全身麻醉開刀後昏睡了2至3天。她提到醫師特別叮囑術後暫時不要喝豆漿，引發術後飲食</description>
-</item>
-<item>
-<title>比炸物更傷血管的是這類肉！醫壞膽固醇飆140 不當苦行僧也能護心</title>
-<link>https://health.tvbs.com.tw/regimen/368290</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368290</guid>
-<pubDate>Mon, 21 Dec 2026 16:30:00 +0800</pubDate>
-<dc:creator>高麗玲</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>膽固醇</category>
-<category>加工肉</category>
-<category>睡眠</category>
-<category>運動</category>
-<category>預防心梗</category>
-<category>心臟健康</category>
-<category>飲食保健</category>
-<category>陳志維</category>
-<description>多數人以為炸物最傷血管，護心就得像苦行僧啃水煮餐。台北醫學大學附設醫院心臟內科主治醫師陳志維揭露，加工肉比炸物更傷血管；而他也自曝40歲出頭時，壞膽固醇曾飆到1</description>
 </item>
 </channel>
 </rss>
