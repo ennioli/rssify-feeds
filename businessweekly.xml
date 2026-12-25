@@ -5,8 +5,25 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:51:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:25:35 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>刷卡收簡訊時代結束？OTP退場倒數，富邦、台新新光、國泰金推新招</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023853</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023853</guid>
+<pubDate>Thu, 24 Dec 2026 17:27:05 +0800</pubDate>
+<dc:creator>姚惠茹</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>OTP</category>
+<category>AI</category>
+<category>驗證</category>
+<category>rssify:score=3</category>
+<description>隨著詐騙與駭客開始導入生成式AI與自動化攻擊工具，台灣金融業的資訊安全防線正迎來一場結構性的大洗牌，今年的金融科技展（FinTech Taipei）現場，富邦金控、台新新光金控與國泰金控罕見釋出明確訊
+
+[rssify 3/5] 談金融業因應生成式AI詐騙、淘汰簡訊OTP的資安轉型，屬金控公司的產業動向分析，但非通路零售或企業導入AI的核心題材。</description>
+</item>
 <item>
 <title>每週上班24小時也能當正職！日本餐飲巨頭為何瞄準家庭主婦？</title>
 <link>https://www.businessweekly.com.tw/management/blog/3023852</link>
@@ -1692,20 +1709,6 @@
 <description>黃仁勳辭去輝達執行長與董事！本文從公司治理與組織行為學深入剖析，揭開輝達在「創辦人症候群」與董事會「權力閒置」下，如何因高度集權與缺乏接班機制引爆誠信危機。對照台積電的制度化傳承，解析台灣家族企業與投資人該如何從年報與董事結構中，提前看穿企業治理的隱憂。
 
 [rssify 4/5] 從輝達案例剖析創辦人企業治理並對照台積電與台灣家族企業，屬公司經營分析。</description>
-</item>
-<item>
-<title>AI時代最危險的主管，可能是公司裡最忙的那一個</title>
-<link>https://www.businessweekly.com.tw/article/blog/3023584</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/article/blog/3023584</guid>
-<pubDate>Mon, 16 Nov 2026 16:10:07 +0800</pubDate>
-<dc:creator>商周集團執行長 郭奕伶</dc:creator>
-<category>article</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>商業周刊</category>
-<category>rssify:score=3</category>
-<description>[rssify 3/5] 摘要為空，僅憑標題判斷：談AI時代的主管管理，與企業導入AI相關。</description>
 </item>
 </channel>
 </rss>
