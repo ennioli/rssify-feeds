@@ -5,7 +5,7 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 25 Dec 2026 16:27:35 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 18:27:56 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>每天刷牙還是蛀牙？牙醫揭瑞典研究新發現 做對1動作蛀牙降26%</title>
@@ -21,6 +21,24 @@
 <category>泡泡牙線法</category>
 <category>李家君</category>
 <description>每天乖乖刷牙卻還是頻繁蛀牙？全球高達半數人口深受口腔疾病所苦！健康主播鄭凱云在網路節目《如果云知道》邀請牙科醫師李家君翻轉傳統迷思，刷完牙後立刻把嘴巴漱得太乾淨</description>
+</item>
+<item>
+<title>防跌倒別只靠健走！原地抬腿踏步+夜市藥燉排骨，中醫拆解強骨關鍵</title>
+<link>https://health.tvbs.com.tw/review/368381</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/review/368381</guid>
+<pubDate>Sat, 26 Dec 2026 00:02:00 +0800</pubDate>
+<dc:creator>許寶仁</dc:creator>
+<category>review</category>
+<category>review</category>
+<category>肌少症</category>
+<category>超慢走</category>
+<category>原地踏步</category>
+<category>冬天養腎</category>
+<category>藥燉排骨</category>
+<category>骨碎補</category>
+<category>沈瑞斌</category>
+<category>康志森</category>
+<description>冬天預防肌少症、維持心肺並強健骨骼，得靠運動與食補雙管齊下。博仁醫院副院長康志森與中醫師沈瑞斌在《健康2.0》節目中分享，長輩透過安全原地體操與超慢走可防跌倒，</description>
 </item>
 <item>
 <title>馬鈴薯不削皮更健康？「1煮法」糖尿病風險高20% 醫揭3吃法最安心</title>
@@ -1748,24 +1766,6 @@
 <category>邊境檢疫</category>
 <category>曾淑慧</category>
 <description>疾管署12/21表示，世界衛生組織（WHO）12/20公布中國新疆維吾爾自治區烏魯木齊市3例中東呼吸症候群冠狀病毒感染症（MERS）確定病例初步調查結果。目前有</description>
-</item>
-<item>
-<title>鍾欣凌開刀「補洞」暴瘦10公斤！術後禁喝豆漿 營養師：這幾種蔬菜先別碰</title>
-<link>https://health.tvbs.com.tw/medical/368289</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368289</guid>
-<pubDate>Mon, 21 Dec 2026 16:33:00 +0800</pubDate>
-<dc:creator>許佳惠</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>鍾欣凌</category>
-<category>疝氣手術</category>
-<category>豆漿</category>
-<category>豆漿禁忌</category>
-<category>術後飲食</category>
-<category>脹氣預防</category>
-<category>產氣食物</category>
-<category>曾建銘</category>
-<description>金鐘影后鍾欣凌近日出席活動時透露，3個月前因疝氣接受手術，整整瘦了10公斤，並在全身麻醉開刀後昏睡了2至3天。她提到醫師特別叮囑術後暫時不要喝豆漿，引發術後飲食</description>
 </item>
 </channel>
 </rss>
