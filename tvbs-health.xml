@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:28:20 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:26:40 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>增肌不增肥！醫教1飲食法搭配運動 高低碳日這樣安排</title>
+<link>https://health.tvbs.com.tw/regimen/368230</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368230</guid>
+<pubDate>Sat, 26 Dec 2026 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>增肌</category>
+<category>減脂</category>
+<category>碳水循環</category>
+<category>健身</category>
+<category>低碳日</category>
+<category>高碳日</category>
+<category>蕭捷健</category>
+<description>減重成功後，該如何維持理想體態，甚至進一步增加肌肉量？減重醫師蕭捷健分享，減脂期、維持期與增肌期的飲食及運動策略有所不同，掌握各階段的重點，才能循序漸進打造理想</description>
+</item>
 <item>
 <title>冬天的水果都好甜 怕血糖飆、脂肪肝都不敢吃？營養師揭4招安心挑</title>
 <link>https://health.tvbs.com.tw/nutrition/368334</link>
@@ -1749,24 +1766,6 @@
 <category>日本研究</category>
 <category>楊宗衡</category>
 <description>每天走6,000步能讓體重下降嗎？日本一項大規模世代研究追蹤超過5萬名成人，運用手機步數結合健檢資料進行機器學習分析，結果顯示步行與體重變化之間的關係因人而異。</description>
-</item>
-<item>
-<title>冬天沒蓋厚被卻半夜狂流汗？經前盜汗恐是3訊號，營養師教4招改善</title>
-<link>https://health.tvbs.com.tw/regimen/368293</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368293</guid>
-<pubDate>Mon, 21 Dec 2026 17:09:00 +0800</pubDate>
-<dc:creator>朱育嫻</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>經前夜間盜汗</category>
-<category>經前症候群</category>
-<category>生理期保養</category>
-<category>荷爾蒙失調</category>
-<category>黃體素濃度上升</category>
-<category>半夜熱醒</category>
-<category>穩定荷爾蒙吃什麼</category>
-<category>廖余姍</category>
-<description>冬天睡覺被子沒蓋厚，但每逢「好朋友」來前一周卻總熱醒、汗濕枕頭？營養師廖余姍指出，這多屬正常的「經前症候群（PMS）」訊號，除了荷爾蒙牽動大腦誤判體溫，半夜血糖</description>
 </item>
 </channel>
 </rss>
