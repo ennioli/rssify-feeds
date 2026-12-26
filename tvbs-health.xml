@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:26:40 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 02:27:39 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>護骨別只吞鈣片！骨科名醫坐著「做這招」72歲母免吃藥2周膝較不痛</title>
+<link>https://health.tvbs.com.tw/bone/368373</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/bone/368373</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0800</pubDate>
+<dc:creator>高麗玲</dc:creator>
+<category>bone</category>
+<category>bone</category>
+<category>肌力訓練</category>
+<category>骨質疏鬆</category>
+<category>骨骼健康</category>
+<category>駝背改善</category>
+<category>飲食營養</category>
+<category>健康養生</category>
+<category>居家運動</category>
+<category>李境祐</category>
+<description>許多人想保骨就吞鈣片，或膝痛只吃藥與保健品，卻忽略40歲起骨本與肌力齊流失。台北醫學大學附設醫院脊椎骨科主任李境祐指出，保骨不只靠鈣，他每天在家練不到30分鐘，</description>
+</item>
 <item>
 <title>增肌不增肥！醫教1飲食法搭配運動 高低碳日這樣安排</title>
 <link>https://health.tvbs.com.tw/regimen/368230</link>
@@ -1749,23 +1767,6 @@
 <category>麻醉技術</category>
 <category>陳在昕</category>
 <description>70歲陳太太左膝嚴重退化性關節炎，因怕換關節劇痛拖延數年，打針、推拿花錢仍不見效。澄清醫院中港院區麻醉科主治醫師陳在昕指出，透過超音波導引神經阻斷術止痛且保肌力</description>
-</item>
-<item>
-<title>每天走路6000步體重會降嗎？日本5萬人研究曝真相 1種人降幅最明顯</title>
-<link>https://health.tvbs.com.tw/regimen/368294</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368294</guid>
-<pubDate>Mon, 21 Dec 2026 17:20:00 +0800</pubDate>
-<dc:creator>羅以容</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>減肥</category>
-<category>走路</category>
-<category>走路減肥</category>
-<category>BMI</category>
-<category>步行</category>
-<category>日本研究</category>
-<category>楊宗衡</category>
-<description>每天走6,000步能讓體重下降嗎？日本一項大規模世代研究追蹤超過5萬名成人，運用手機步數結合健檢資料進行機器學習分析，結果顯示步行與體重變化之間的關係因人而異。</description>
 </item>
 </channel>
 </rss>
