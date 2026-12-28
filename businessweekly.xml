@@ -5,8 +5,59 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 25 Dec 2026 08:25:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:43:08 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>川普私訊稱「台灣是中國的一部分」！抗中10年竟大逆轉？2劇本看台灣風險</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023863</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023863</guid>
+<pubDate>Mon, 28 Dec 2026 17:18:15 +0800</pubDate>
+<dc:creator>曹博凱</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>中國</category>
+<category>AI晶片</category>
+<category>川普</category>
+<category>rssify:score=4</category>
+<description>川普從抗中轉向示好習近平，為何態度大轉彎？從AI晶片管制到稀土戰，拆解川普對中政策轉變的背後盤算，以及美中交好、交惡兩大劇本，對台灣的機會與風險。
+
+[rssify 4/5] 分析川普對中政策轉變、晶片管制與稀土戰對台灣的風險與機會，屬國際經濟情勢影響台灣。</description>
+</item>
+<item>
+<title>不賣晶片給中國，反而可能壯大對手？美國科技戰的兩難</title>
+<link>https://www.businessweekly.com.tw/international/blog/3023857</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023857</guid>
+<pubDate>Mon, 28 Dec 2026 13:50:00 +0800</pubDate>
+<dc:creator>蘇瑪雅．凱因斯（Soumaya Keynes）、查德．鮑恩（Chad P. Bown）</dc:creator>
+<category>international</category>
+<category>國際</category>
+<category>全球話題</category>
+<category>AI</category>
+<category>中國</category>
+<category>晶片</category>
+<category>rssify:score=3</category>
+<description>美國國會加強晶片出口管制，川普卻認為此舉可能加速中國擺脫對美國技術的依賴。美國晶片業者認為，出口管制恐讓中國工程師轉向其他AI平台，協助競爭對手改善產品。研究發現，遭美國出口管制的中國進口商，研發支出
+
+[rssify 3/5] 分析晶片出口管制對美中業者與研發的影響，屬產業與國際經濟分析。</description>
+</item>
+<item>
+<title>川普拒簽卻不否決！晶片管制法案為何仍能生效？</title>
+<link>https://www.businessweekly.com.tw/focus/blog/3023855</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023855</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:13 +0800</pubDate>
+<dc:creator>中央社</dc:creator>
+<category>focus</category>
+<category>焦點</category>
+<category>時事分析</category>
+<category>AI晶片</category>
+<category>川普</category>
+<category>晶片出口管制</category>
+<category>rssify:score=3</category>
+<description>川普宣布不簽署晶片管制法案，卻也不打算否決，法案預計於2027年1月2日生效。為何總統不簽署，法案仍能成為法律？美國對中晶片出口管制將如何改變？
+
+[rssify 3/5] 說明美國晶片管制法案生效及對中出口管制變化，牽動台灣所在的半導體產業。</description>
+</item>
 <item>
 <title>刷卡收簡訊時代結束？OTP退場倒數，富邦、台新新光、國泰金推新招</title>
 <link>https://www.businessweekly.com.tw/focus/blog/3023853</link>
@@ -1661,54 +1712,6 @@
 <description>黃仁勳辭去輝達執行長，一人直管約60位主管的扁平化管理模式，意外暴露接班危機。本文解析扁平化組織的3大缺點，以及台灣企業如何透過3個問題，檢視過度依賴老闆的管理風險。
 
 [rssify 3/5] 輝達組織管理與接班分析,屬公司經營分析,並延伸到台灣企業的管理風險,但與AI導入或通路零售較無直接關係。</description>
-</item>
-<item>
-<title>沒了黃仁勳，美國AI領頭的跑慢了！台廠供應鏈董座：中國絕對相對得利</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023594</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023594</guid>
-<pubDate>Tue, 17 Nov 2026 10:47:58 +0800</pubDate>
-<dc:creator>劉燿瑜</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳下台，加上美國AI晶片管制恐再升級，能打擊中國AI發展？本文解析中國對輝達的依賴、如何以華為自研晶片和海外租算力等策略突圍，以及美中AI競爭的長短期變數。
-
-[rssify 3/5] 談美中AI晶片競爭與台廠供應鏈，屬國際經濟對台灣的影響，符合需求。</description>
-</item>
-<item>
-<title>馬斯克揪矽谷大咖搶救黃仁勳！17萬人連署、密組作戰中心…重返輝達難在哪？</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023591</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023591</guid>
-<pubDate>Mon, 16 Nov 2026 17:30:47 +0800</pubDate>
-<dc:creator>管婺媛</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>馬斯克號召矽谷大咖搶救黃仁勳、17萬人連署，力促他重返輝達。但美國財長公開反對，董事會也啟動接班遴選。本文解析黃仁勳回歸輝達面臨的4大關卡。
-
-[rssify 3/5] 輝達執行長去留涉及公司經營與治理分析,與產業及公司經營分析相符,但偏人物八卦。</description>
-</item>
-<item>
-<title>黃仁勳下台之後：從輝達看創辦人企業的治理問題</title>
-<link>https://www.businessweekly.com.tw/management/blog/3023588</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/management/blog/3023588</guid>
-<pubDate>Mon, 16 Nov 2026 16:47:10 +0800</pubDate>
-<dc:creator>陳世哲（國立中山大學教授）、曹瓊文 （國立臺南大學教授）</dc:creator>
-<category>management</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>管理</category>
-<category>rssify:score=4</category>
-<description>黃仁勳辭去輝達執行長與董事！本文從公司治理與組織行為學深入剖析，揭開輝達在「創辦人症候群」與董事會「權力閒置」下，如何因高度集權與缺乏接班機制引爆誠信危機。對照台積電的制度化傳承，解析台灣家族企業與投資人該如何從年報與董事結構中，提前看穿企業治理的隱憂。
-
-[rssify 4/5] 從輝達案例剖析創辦人企業治理並對照台積電與台灣家族企業，屬公司經營分析。</description>
 </item>
 </channel>
 </rss>
