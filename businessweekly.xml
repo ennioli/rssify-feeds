@@ -5,8 +5,26 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:43:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:45:53 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>馬斯克是貴人還是禍害？張忠謀昔做DRAM受挫，台積電40年代工模式迎來新考驗</title>
+<link>https://www.businessweekly.com.tw/business/blog/3023865</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/business/blog/3023865</guid>
+<pubDate>Mon, 28 Dec 2026 18:11:40 +0800</pubDate>
+<dc:creator>陳祈安</dc:creator>
+<category>business</category>
+<category>財經</category>
+<category>產業動態</category>
+<category>Terafab</category>
+<category>記憶體</category>
+<category>晶片</category>
+<category>台積電</category>
+<category>rssify:score=4</category>
+<description>AI晶片受限於記憶體牆，馬斯克 Terafab 與輝達接連提出記憶體整合需求。半導體專家王智立解析台積電長期不碰記憶體的原因，以及代工模式可能的調整。
+
+[rssify 4/5] 內容分析台積電代工模式在 AI 晶片記憶體整合需求下的挑戰與可能調整，屬產業與公司經營分析。</description>
+</item>
 <item>
 <title>川普私訊稱「台灣是中國的一部分」！抗中10年竟大逆轉？2劇本看台灣風險</title>
 <link>https://www.businessweekly.com.tw/focus/blog/3023863</link>
@@ -1696,22 +1714,6 @@
 <description>全聯自營「小時達」在自家外送業績中超越Uber Eats、foodpanda。商品不加價、滿額免運，全聯如何負擔配送成本？為何堅持自己做外送？
 
 [rssify 5/5] 全聯小時達外送營收與成本分析,正是台灣通路與零售轉型的經營分析。</description>
-</item>
-<item>
-<title>黃仁勳直管60人、不做一對一面談，扁平化管理留給輝達的3個接班陷阱</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023597</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023597</guid>
-<pubDate>Tue, 17 Nov 2026 14:34:46 +0800</pubDate>
-<dc:creator>程倚華</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳辭去輝達執行長，一人直管約60位主管的扁平化管理模式，意外暴露接班危機。本文解析扁平化組織的3大缺點，以及台灣企業如何透過3個問題，檢視過度依賴老闆的管理風險。
-
-[rssify 3/5] 輝達組織管理與接班分析,屬公司經營分析,並延伸到台灣企業的管理風險,但與AI導入或通路零售較無直接關係。</description>
 </item>
 </channel>
 </rss>
