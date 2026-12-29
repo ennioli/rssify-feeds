@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:50:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 20:51:34 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>在家正常開車卻出事？醫：高齡駕駛3異狀恐是失智症</title>
+<link>https://health.tvbs.com.tw/medical/368454</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368454</guid>
+<pubDate>Wed, 30 Dec 2026 03:19:00 +0800</pubDate>
+<dc:creator>丁彥伶</dc:creator>
+<category>medical</category>
+<category>medical</category>
+<category>失智症</category>
+<category>阿茲海默症</category>
+<category>高齡駕駛</category>
+<category>交通安全</category>
+<category>認知功能</category>
+<category>新藥治療</category>
+<category>吳俊毅</category>
+<description>最近接連發生高齡駕駛暴衝，以及疑似失智長者獨自騎車、開車迷航甚至自撞受困的交通意外。衛生福利部台北醫院失智症中心吳俊毅主任提醒，高齡者交通事故原因可能不只是反應</description>
+</item>
 <item>
 <title>皮膚乾癢是身體在求救！醫揭冬天多吃「這1色食物」補水又潤膚</title>
 <link>https://health.tvbs.com.tw/regimen/368450</link>
@@ -1753,23 +1770,6 @@
 <category>余垣斌</category>
 <category>林世強</category>
 <description>洗澡摸到脖子腫塊、腋下或鼠蹊部不明腫脹，當心可能是淋巴癌警訊！83歲吳女士2023年確診侵襲性B細胞淋巴癌，歷經多次治療仍反覆復發，後接受CAR-T細胞治療，P</description>
-</item>
-<item>
-<title>喝無糖豆漿難補骨！加「這1匙」鈣吸收飆3倍，忌搭1營養素</title>
-<link>https://health.tvbs.com.tw/nutrition/368359</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/nutrition/368359</guid>
-<pubDate>Wed, 23 Dec 2026 18:30:00 +0800</pubDate>
-<dc:creator>丁彥伶</dc:creator>
-<category>nutrition</category>
-<category>nutrition</category>
-<category>豆漿</category>
-<category>補鈣</category>
-<category>黑芝麻</category>
-<category>骨質疏鬆</category>
-<category>蛋白質</category>
-<category>鮮乳</category>
-<category>林奕岑</category>
-<description>無糖豆漿高蛋白又低熱量，是許多人的補蛋白質聖品，甚至有人以為每天喝就能預防骨質疏鬆。不過這項觀念卻被骨科醫師打臉，直指想靠單喝豆漿補骨恐怕白費心機，建議在豆漿裡</description>
 </item>
 </channel>
 </rss>
