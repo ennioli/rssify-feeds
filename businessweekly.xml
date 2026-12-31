@@ -5,8 +5,26 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:54:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:01:01 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>美國1月升息機率達85％！AI投資會被打斷嗎？拆解台廠下一波訂單新變數</title>
+<link>https://www.businessweekly.com.tw/international/blog/3023897</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023897</guid>
+<pubDate>Thu, 31 Dec 2026 12:09:50 +0800</pubDate>
+<dc:creator>曹博凱</dc:creator>
+<category>international</category>
+<category>國際</category>
+<category>全球話題</category>
+<category>聯準會</category>
+<category>通膨</category>
+<category>升息</category>
+<category>台廠</category>
+<category>rssify:score=5</category>
+<description>聯準會12月會議紀錄釋出偏鷹訊號，市場估2027年1月升息機率達85％。企業轉嫁成本能力增強、中性利率估計上修，然而，美國全年不降息的風險，卻成了台灣AI伺服器廠的新變數。摘要：聯準會公布12月最新會
+
+[rssify 5/5] 分析聯準會升息預期對台灣 AI 伺服器廠訂單的影響，正屬國際經濟對台灣的影響與產業分析。</description>
+</item>
 <item>
 <title>僅1成AI試點活過半年！和碩為何不急著算ROI？3個關鍵走出試點地獄，年省2.5億</title>
 <link>https://www.businessweekly.com.tw/management/blog/3023883</link>
@@ -1699,22 +1717,6 @@
 <description>台中高鐵旁將迎來新百貨「D-ONE第一大天地」！原訂2026年底開幕，如今進度如何？精品大道、美食區、凱賓斯基酒店有哪些亮點？
 
 [rssify 4/5] 廣三SOGO斥資260億蓋百貨,屬台灣通路與零售的轉型與經營題材。</description>
-</item>
-<item>
-<title>輝達法說會》董事會拒黃仁勳回鍋，第3季營收翻倍、喊話台廠擴產</title>
-<link>https://www.businessweekly.com.tw/international/blog/3023604</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/international/blog/3023604</guid>
-<pubDate>Wed, 18 Nov 2026 10:55:57 +0800</pubDate>
-<dc:creator>黃苡宣 編譯</dc:creator>
-<category>international</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>國際</category>
-<category>rssify:score=3</category>
-<description>黃仁勳才公開說願意回任，輝達董事長幾小時後就把門關上。在這場沒有黃仁勳的法說會上，營收翻倍、財測再創新高，景碩、矽品擴產也照常進行；但1,180億美元的融資擔保沒有喊停，新團隊怎麼回應華爾街的疑慮，才是真正的看點。
-
-[rssify 3/5] 輝達財報與台廠（景碩、矽品）擴產，屬產業與公司經營分析及對台灣的影響，符合需求。</description>
 </item>
 </channel>
 </rss>
