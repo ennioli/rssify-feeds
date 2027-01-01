@@ -5,8 +5,26 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 01 Jan 2027 03:05:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:06:12 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>痛風不痛了藥還要繼續吃嗎？發作超過20次小心腎功能開始倒數</title>
+<link>https://health.tvbs.com.tw/review/368503</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/review/368503</guid>
+<pubDate>Fri, 01 Jan 2027 13:05:00 +0800</pubDate>
+<dc:creator>戎華儀</dc:creator>
+<category>review</category>
+<category>review</category>
+<category>痛風</category>
+<category>尿酸結晶</category>
+<category>高尿酸</category>
+<category>腎臟病</category>
+<category>腎絲球過濾率</category>
+<category>腎臟病分期</category>
+<category>高草酸食物</category>
+<category>江守山</category>
+<description>冬天是痛風容易發作的季節，一旦痛起來相當要命，必須長期吃降尿酸藥物控制，但不少病患總在發作時才吃藥，腎臟科醫師江守山提醒，痛風發作次數超過20次就會傷害腎功能，</description>
+</item>
 <item>
 <title>美國下修至50歲常規施打！中壯年免疫力悄崩盤 醫示警：出國感冒極易引發奪命肺炎</title>
 <link>https://health.tvbs.com.tw/strong/368387</link>
@@ -1749,24 +1767,6 @@
 <category>半夜痛醒</category>
 <category>粘靖旻</category>
 <description>你是愛好追逐演唱會一族嗎？現場極盡放大的聲光齊下，很有可能被強光照到，眼睛刺痛、流淚，直覺想伸手揉一揉？眼科醫師提醒，電焊光、雪地反光、紫外線燈及日光浴燈管，都</description>
-</item>
-<item>
-<title>寒流來小心腦中風心臟病發！起床別急著下床 先暖身穿好衣服 留意急症發作徵兆</title>
-<link>https://health.tvbs.com.tw/medical/368396</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368396</guid>
-<pubDate>Sun, 27 Dec 2026 00:01:00 +0800</pubDate>
-<dc:creator>戎華儀</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>寒流</category>
-<category>腦中風</category>
-<category>心臟病</category>
-<category>心臟病急性發作</category>
-<category>腦中風發作症狀</category>
-<category>胸悶胸痛</category>
-<category>糖尿病保暖</category>
-<category>嘴巴歪斜</category>
-<description>中央氣象署預報，最近幾天寒流來襲，部分地區會出現10度以下低溫，台北市衛生局提醒民眾，低溫可能造成血管收縮、血壓升高，會增加心臟病、腦中風發作的風險，呼籲三高的</description>
 </item>
 </channel>
 </rss>
