@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:03:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:05:00 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>走路不是越快越好！日本名醫揭健走4大訣竅 70歲、80歲走法大不同</title>
+<link>https://health.tvbs.com.tw/regimen/368228</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368228</guid>
+<pubDate>Fri, 01 Jan 2027 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>走路</category>
+<category>健走</category>
+<category>肌力訓練</category>
+<category>居家運動</category>
+<category>防跌</category>
+<category>心肺功能</category>
+<category>和田秀樹</category>
+<description>想要老了依然走得穩、保有行動力，走路是簡單又容易實踐的全身性運動。不過，走路並非越快越好，隨著年齡增長，健走方式也需要調整，尤其70歲與80歲的走路方式大有不同</description>
+</item>
 <item>
 <title>別再亂吞魚油！11萬人研究警告：這些人慘了 心房顫動飆43％恐中風</title>
 <link>https://health.tvbs.com.tw/nutrition/368317</link>
@@ -1750,23 +1767,6 @@
 <category>居家運動</category>
 <category>李境祐</category>
 <description>許多人想保骨就吞鈣片，或膝痛只吃藥與保健品，卻忽略40歲起骨本與肌力齊流失。台北醫學大學附設醫院脊椎骨科主任李境祐指出，保骨不只靠鈣，他每天在家練不到30分鐘，</description>
-</item>
-<item>
-<title>增肌不增肥！醫教1飲食法搭配運動 高低碳日這樣安排</title>
-<link>https://health.tvbs.com.tw/regimen/368230</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368230</guid>
-<pubDate>Sat, 26 Dec 2026 08:08:00 +0800</pubDate>
-<dc:creator>郭庚儒</dc:creator>
-<category>regimen</category>
-<category>regimen</category>
-<category>增肌</category>
-<category>減脂</category>
-<category>碳水循環</category>
-<category>健身</category>
-<category>低碳日</category>
-<category>高碳日</category>
-<category>蕭捷健</category>
-<description>減重成功後，該如何維持理想體態，甚至進一步增加肌肉量？減重醫師蕭捷健分享，減脂期、維持期與增肌期的飲食及運動策略有所不同，掌握各階段的重點，才能循序漸進打造理想</description>
 </item>
 </channel>
 </rss>
