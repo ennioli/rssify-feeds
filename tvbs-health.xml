@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 01 Jan 2027 07:06:12 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:06:48 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>1月當季蔬菜推薦：洋蔥穩血糖！譚敦慈推「這神菜」：降血壓第1名</title>
+<link>https://health.tvbs.com.tw/nutrition/368427</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/nutrition/368427</guid>
+<pubDate>Fri, 01 Jan 2027 16:42:00 +0800</pubDate>
+<dc:creator>丁彥伶</dc:creator>
+<category>nutrition</category>
+<category>nutrition</category>
+<category>editor</category>
+<category>冬季蔬菜</category>
+<category>一月蔬菜</category>
+<category>香菇</category>
+<category>芹菜</category>
+<category>洋蔥</category>
+<category>營養功效</category>
+<description>台灣氣候溫和，許多蔬菜利用栽種技術，一年四季都吃得到，不過當令蔬菜在適當的生長季節，長得最快也最好，不僅最合時節口味也最清甜，而且免用農藥和促生長劑，安全又環保</description>
+</item>
 <item>
 <title>痛風不痛了藥還要繼續吃嗎？發作超過20次小心腎功能開始倒數</title>
 <link>https://health.tvbs.com.tw/review/368503</link>
@@ -1749,24 +1766,6 @@
 <category>雨揚</category>
 <category>事業運</category>
 <description>命理專家雨揚老師表示，本周12/27～1/2，最好運的前三名是羊、豬、蛇。各生肖的運勢如下，一顆星代表風水輪流轉，下周會更好、兩顆星代表要再多加把勁，運勢會提升</description>
-</item>
-<item>
-<title>追演唱會被強光照到 不痛就沒事？醫揭「延遲發作」：恐半夜痛醒！</title>
-<link>https://health.tvbs.com.tw/medical/368393</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/medical/368393</guid>
-<pubDate>Sun, 27 Dec 2026 00:27:00 +0800</pubDate>
-<dc:creator>李南燕</dc:creator>
-<category>medical</category>
-<category>medical</category>
-<category>追演唱會</category>
-<category>強光傷害</category>
-<category>角膜灼傷</category>
-<category>紫外線</category>
-<category>緊急處理</category>
-<category>隱形眼鏡</category>
-<category>半夜痛醒</category>
-<category>粘靖旻</category>
-<description>你是愛好追逐演唱會一族嗎？現場極盡放大的聲光齊下，很有可能被強光照到，眼睛刺痛、流淚，直覺想伸手揉一揉？眼科醫師提醒，電焊光、雪地反光、紫外線燈及日光浴燈管，都</description>
 </item>
 </channel>
 </rss>

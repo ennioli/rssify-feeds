@@ -5,8 +5,21 @@
 <link>https://www.businessweekly.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:04:06 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:06:48 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/businessweekly.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>如果我坐在那張聽證會的椅子上</title>
+<link>https://www.businessweekly.com.tw/management/blog/3023864</link>
+<guid isPermaLink="false">https://www.businessweekly.com.tw/management/blog/3023864</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:09 +0800</pubDate>
+<dc:creator>商周集團執行長 郭奕伶</dc:creator>
+<category>management</category>
+<category>管理</category>
+<category>rssify:score=3</category>
+<description>在美國國會聽證會上，黃仁勳被追問：誰對輝達的出口管制負最終責任？「應該是Tim Teter。」他指向法務長。隔天，輪到Teter接受質詢，答案卻是：「團隊與全公司的共同努力。」讀著兩人的證詞，我如坐針
+
+[rssify 3/5] 以黃仁勳與輝達法務長在出口管制聽證會的證詞切入，屬於公司治理與管理責任的經營分析。</description>
+</item>
 <item>
 <title>台達電創辦人辭世》台灣工程師精神企業家第一人：鄭崇華從15人小公司走到AI電源龍頭</title>
 <link>https://www.businessweekly.com.tw/business/blog/3023901</link>
@@ -1703,22 +1716,6 @@
 <description>史上最大的上市案，首日漲了17％，用開盤價追進的人卻虧了13％。Anthropic掛牌當天，輝達、台積電ADR、費半全都收黑。1,073億美元的資金從哪裡來？高利率、輝達、超微3大壓力還沒解除，台灣鏟子股的股價，恐怕還得再等等。
 
 [rssify 3/5] 分析Anthropic上市對輝達、台積電及台灣鏟子股的影響，屬國際經濟與AI產業對台灣的影響，但偏股價行情。</description>
-</item>
-<item>
-<title>輝達史上最難開員工大會！加薪、發股票卻漏了這件事…「離職傳染效應」恐升溫</title>
-<link>https://www.businessweekly.com.tw/focus/blog/3023613</link>
-<guid isPermaLink="false">https://www.businessweekly.com.tw/focus/blog/3023613</guid>
-<pubDate>Thu, 19 Nov 2026 18:27:40 +0800</pubDate>
-<dc:creator>蔡茹涵</dc:creator>
-<category>focus</category>
-<category>雜誌</category>
-<category>商業周刊</category>
-<category>商周專欄</category>
-<category>焦點</category>
-<category>rssify:score=3</category>
-<description>黃仁勳請辭後，輝達召開員工大會，宣布提前加薪、發放額外股票，8位高層輪番喊話，卻取消員工問答環節。新團隊做對哪些事，又犯下什麼管理錯誤？
-
-[rssify 3/5] 輝達員工大會與管理分析屬公司經營分析,符合想看的產業與公司經營面向。</description>
 </item>
 </channel>
 </rss>
