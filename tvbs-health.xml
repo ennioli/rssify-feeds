@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Fri, 01 Jan 2027 19:09:20 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:10:37 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>壞膽固醇怎麼降？研究揭這種運動 好膽固醇高出3成</title>
+<link>https://health.tvbs.com.tw/regimen/368229</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/regimen/368229</guid>
+<pubDate>Sat, 02 Jan 2027 08:08:00 +0800</pubDate>
+<dc:creator>郭庚儒</dc:creator>
+<category>regimen</category>
+<category>regimen</category>
+<category>降膽固醇</category>
+<category>好膽固醇</category>
+<category>有氧運動</category>
+<category>肌力訓練</category>
+<category>心血管健康</category>
+<category>心血管疾病</category>
+<category>林永青</category>
+<description>健檢發現膽固醇超標，除了控制飲食，還能如何改善？膽固醇過高恐增加動脈硬化、心肌梗塞等心血管疾病風險，而規律運動也是血脂管理的關鍵。究竟哪種運動有助於降低壞膽固醇</description>
+</item>
 <item>
 <title>1/2星座運勢 牡羊大筆入帳就看這天、雙子多方進財！處女工作表現突出</title>
 <link>https://health.tvbs.com.tw/life/368480</link>
@@ -1749,24 +1766,6 @@
 <category>幸運色</category>
 <category>小孟老師</category>
 <description>12/28星座運勢出爐！命理專家小孟老師指出，牡羊座工作適合參與團體活動，感情有機會取得進展；天蠍座外出可望看見商機。巨蟹座則要留意工作上的吐嘲，避免動怒。一起</description>
-</item>
-<item>
-<title>全台一週天氣／跨年「全台凍番薯」？跨年週洗三溫暖 從這天變臉</title>
-<link>https://health.tvbs.com.tw/life/368399</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/life/368399</guid>
-<pubDate>Mon, 28 Dec 2026 01:35:00 +0800</pubDate>
-<dc:creator>李南燕</dc:creator>
-<category>life</category>
-<category>life</category>
-<category>跨年天氣</category>
-<category>低溫特報</category>
-<category>強風特報</category>
-<category>高山降雪</category>
-<category>元旦</category>
-<category>天氣</category>
-<category>一週天氣</category>
-<category>氣象署</category>
-<description>就要告別2026，本週「跨年週」天氣卻是大洗三溫暖！氣象署預報指出，今（12/28）起天氣呈現「先冷後暖、跨年水氣增、元旦再轉冷」3階段變化。明起白天溫暖舒適，</description>
 </item>
 </channel>
 </rss>
