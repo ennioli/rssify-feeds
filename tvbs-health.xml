@@ -5,8 +5,25 @@
 <link>https://health.tvbs.com.tw/</link>
 <description> — filtered by rssify 0.1</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 02 Jan 2027 03:11:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 05:11:28 +0000</lastBuildDate>
 <atom:link href="https://ennioli.github.io/rssify-feeds/tvbs-health.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>9成痔瘡免開刀！醫揭4招改善 免治馬桶直接沖、蹲著泡痔瘡都錯</title>
+<link>https://health.tvbs.com.tw/review/368470</link>
+<guid isPermaLink="false">https://health.tvbs.com.tw/review/368470</guid>
+<pubDate>Sat, 02 Jan 2027 11:30:00 +0800</pubDate>
+<dc:creator>羅以容</dc:creator>
+<category>review</category>
+<category>review</category>
+<category>痔瘡</category>
+<category>痔瘡改善</category>
+<category>痔瘡開刀</category>
+<category>痔瘡好不了</category>
+<category>痔瘡很痛</category>
+<category>陳威智</category>
+<category>排便</category>
+<description>俗話說「十人九痔」，痔瘡是許多人共同卻又難以啟齒的困擾，常常痛到坐立難安卻不好意思就醫。健康主播鄭凱云在網路節目《如果云知道》邀請大腸直腸外科醫師陳威智分享痔瘡</description>
+</item>
 <item>
 <title>59歲胡文英10℃感冒淋冰水！醫警告這類人別碰 冷氣團來襲快做1事護心</title>
 <link>https://health.tvbs.com.tw/medical/368491</link>
@@ -1749,24 +1766,6 @@
 <category>雲蔚</category>
 <category>新年運勢</category>
 <description>小寒節氣即將於2027年1月5日到來，當多數人還沉浸在跨年收假症候群中，市場卻早已悄然啟動新一波商機。小孟塔羅雲蔚老師點名5個生肖與5個星座，將在這波寒流中逆勢</description>
-</item>
-<item>
-<title>郵局10萬紓困金元旦開跑！利率2.335% 獎金變少、無薪假都能能</title>
-<link>https://health.tvbs.com.tw/life/368398</link>
-<guid isPermaLink="false">https://health.tvbs.com.tw/life/368398</guid>
-<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
-<dc:creator>許寶仁</dc:creator>
-<category>life</category>
-<category>life</category>
-<category>郵局紓困</category>
-<category>保單借款</category>
-<category>低利貸款</category>
-<category>無薪假</category>
-<category>減薪</category>
-<category>郵政壽險</category>
-<category>中華郵政</category>
-<category>2027紓困</category>
-<description>中華郵政宣布2027年1月1日起開辦郵政壽險保單借款紓困，最高可貸10萬元、年利率2.335%，優惠長達3年！除了弱勢族群，只要因無薪假、減薪或獎金縮水導致手頭</description>
 </item>
 </channel>
 </rss>
